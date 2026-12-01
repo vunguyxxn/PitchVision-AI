@@ -1,0 +1,368 @@
+[
+  {
+    "clip": "SNGS-021",
+    "group": "demo",
+    "video": "datasets\\demo\\SNGS-021\\video.mp4",
+    "device": "cuda",
+    "frames": 750,
+    "elapsed_seconds": 408.46,
+    "player_detection": {
+      "frames_with_players": 750,
+      "coverage_pct": 100.0,
+      "mean_players": 16.56,
+      "min_players": 9,
+      "max_players": 24,
+      "mean_goalkeepers": 0.62,
+      "mean_referees": 0.72
+    },
+    "ball_detection": {
+      "evaluated_frames": 75,
+      "stride": 10,
+      "frames_with_raw_ball": 41,
+      "raw_coverage_pct": 54.67,
+      "frames_with_tracked_ball": 41,
+      "tracked_coverage_pct": 54.67,
+      "max_missing_gap_frames": 11,
+      "mean_raw_detections": 0.84
+    },
+    "player_tracking": {
+      "unique_player_tracks": 107,
+      "mean_track_duration_frames": 91.88,
+      "median_track_duration_frames": 22.0,
+      "tracks_under_10_frames": 46
+    },
+    "team_classification": {
+      "fit_crops": 218,
+      "team_transitions": 9724,
+      "team_flips": 435,
+      "track_team_flip_rate_pct": 4.47
+    },
+    "pitch_and_homography": {
+      "mean_valid_keypoints": 8.27,
+      "min_valid_keypoints": 0,
+      "max_valid_keypoints": 13,
+      "frames_ge_4_keypoints": 744,
+      "ge_4_keypoints_pct": 99.2,
+      "frames_homography_ok": 744,
+      "homography_ok_pct": 99.2,
+      "frames_homography_fail": 6,
+      "reproj_err_px_median": 15.83,
+      "reproj_err_px_p90": 25.83,
+      "total_player_projections": 9754,
+      "in_pitch_projections": 9544,
+      "out_of_pitch_projections": 210,
+      "out_of_pitch_rate_pct": 2.15,
+      "frames_all_players_in_pitch": 659,
+      "frames_all_in_pitch_pct": 87.87,
+      "step_jump_m_median": 0.386,
+      "step_jump_m_p95": 4.776,
+      "step_jumps_gt_2m_pct": 12.16,
+      "pitch_assumption_note": "Upstream SoccerPitchConfiguration default 120x70 m (not measured stadium size)."
+    }
+  },
+  {
+    "clip": "SNGS-040",
+    "group": "challenge",
+    "video": "datasets\\challenge\\SNGS-040\\video.mp4",
+    "device": "cuda",
+    "frames": 750,
+    "elapsed_seconds": 391.64,
+    "player_detection": {
+      "frames_with_players": 750,
+      "coverage_pct": 100.0,
+      "mean_players": 17.03,
+      "min_players": 9,
+      "max_players": 28,
+      "mean_goalkeepers": 0.53,
+      "mean_referees": 0.83
+    },
+    "ball_detection": {
+      "evaluated_frames": 75,
+      "stride": 10,
+      "frames_with_raw_ball": 19,
+      "raw_coverage_pct": 25.33,
+      "frames_with_tracked_ball": 19,
+      "tracked_coverage_pct": 25.33,
+      "max_missing_gap_frames": 13,
+      "mean_raw_detections": 0.28
+    },
+    "player_tracking": {
+      "unique_player_tracks": 98,
+      "mean_track_duration_frames": 105.51,
+      "median_track_duration_frames": 36.0,
+      "tracks_under_10_frames": 36
+    },
+    "team_classification": {
+      "fit_crops": 232,
+      "team_transitions": 10242,
+      "team_flips": 657,
+      "track_team_flip_rate_pct": 6.41
+    },
+    "pitch_and_homography": {
+      "mean_valid_keypoints": 9.88,
+      "min_valid_keypoints": 0,
+      "max_valid_keypoints": 14,
+      "frames_ge_4_keypoints": 734,
+      "ge_4_keypoints_pct": 97.87,
+      "frames_homography_ok": 734,
+      "homography_ok_pct": 97.87,
+      "frames_homography_fail": 16,
+      "reproj_err_px_median": 15.42,
+      "reproj_err_px_p90": 28.26,
+      "total_player_projections": 10188,
+      "in_pitch_projections": 9840,
+      "out_of_pitch_projections": 348,
+      "out_of_pitch_rate_pct": 3.42,
+      "frames_all_players_in_pitch": 549,
+      "frames_all_in_pitch_pct": 73.2,
+      "step_jump_m_median": 0.563,
+      "step_jump_m_p95": 5.355,
+      "step_jumps_gt_2m_pct": 19.62,
+      "pitch_assumption_note": "Upstream SoccerPitchConfiguration default 120x70 m (not measured stadium size)."
+    }
+  },
+  {
+    "clip": "SNGS-060",
+    "group": "demo",
+    "video": "datasets\\demo\\SNGS-060\\video.mp4",
+    "device": "cuda",
+    "frames": 750,
+    "elapsed_seconds": 414.11,
+    "player_detection": {
+      "frames_with_players": 750,
+      "coverage_pct": 100.0,
+      "mean_players": 17.0,
+      "min_players": 9,
+      "max_players": 28,
+      "mean_goalkeepers": 0.26,
+      "mean_referees": 1.06
+    },
+    "ball_detection": {
+      "evaluated_frames": 75,
+      "stride": 10,
+      "frames_with_raw_ball": 69,
+      "raw_coverage_pct": 92.0,
+      "frames_with_tracked_ball": 69,
+      "tracked_coverage_pct": 92.0,
+      "max_missing_gap_frames": 1,
+      "mean_raw_detections": 1.84
+    },
+    "player_tracking": {
+      "unique_player_tracks": 101,
+      "mean_track_duration_frames": 109.35,
+      "median_track_duration_frames": 24.0,
+      "tracks_under_10_frames": 32
+    },
+    "team_classification": {
+      "fit_crops": 221,
+      "team_transitions": 10943,
+      "team_flips": 366,
+      "track_team_flip_rate_pct": 3.34
+    },
+    "pitch_and_homography": {
+      "mean_valid_keypoints": 9.81,
+      "min_valid_keypoints": 6,
+      "max_valid_keypoints": 15,
+      "frames_ge_4_keypoints": 750,
+      "ge_4_keypoints_pct": 100.0,
+      "frames_homography_ok": 750,
+      "homography_ok_pct": 100.0,
+      "frames_homography_fail": 0,
+      "reproj_err_px_median": 11.71,
+      "reproj_err_px_p90": 16.7,
+      "total_player_projections": 11044,
+      "in_pitch_projections": 11002,
+      "out_of_pitch_projections": 42,
+      "out_of_pitch_rate_pct": 0.38,
+      "frames_all_players_in_pitch": 705,
+      "frames_all_in_pitch_pct": 94.0,
+      "step_jump_m_median": 0.234,
+      "step_jump_m_p95": 1.389,
+      "step_jumps_gt_2m_pct": 2.68,
+      "pitch_assumption_note": "Upstream SoccerPitchConfiguration default 120x70 m (not measured stadium size)."
+    }
+  },
+  {
+    "clip": "SNGS-078",
+    "group": "demo",
+    "video": "datasets\\demo\\SNGS-078\\video.mp4",
+    "device": "cuda",
+    "frames": 750,
+    "elapsed_seconds": 371.27,
+    "player_detection": {
+      "frames_with_players": 750,
+      "coverage_pct": 100.0,
+      "mean_players": 13.62,
+      "min_players": 4,
+      "max_players": 22,
+      "mean_goalkeepers": 0.34,
+      "mean_referees": 0.3
+    },
+    "ball_detection": {
+      "evaluated_frames": 75,
+      "stride": 10,
+      "frames_with_raw_ball": 51,
+      "raw_coverage_pct": 68.0,
+      "frames_with_tracked_ball": 51,
+      "tracked_coverage_pct": 68.0,
+      "max_missing_gap_frames": 3,
+      "mean_raw_detections": 0.96
+    },
+    "player_tracking": {
+      "unique_player_tracks": 100,
+      "mean_track_duration_frames": 81.15,
+      "median_track_duration_frames": 38.0,
+      "tracks_under_10_frames": 29
+    },
+    "team_classification": {
+      "fit_crops": 182,
+      "team_transitions": 8015,
+      "team_flips": 504,
+      "track_team_flip_rate_pct": 6.29
+    },
+    "pitch_and_homography": {
+      "mean_valid_keypoints": 9.09,
+      "min_valid_keypoints": 0,
+      "max_valid_keypoints": 21,
+      "frames_ge_4_keypoints": 699,
+      "ge_4_keypoints_pct": 93.2,
+      "frames_homography_ok": 699,
+      "homography_ok_pct": 93.2,
+      "frames_homography_fail": 51,
+      "reproj_err_px_median": 15.44,
+      "reproj_err_px_p90": 28.13,
+      "total_player_projections": 7745,
+      "in_pitch_projections": 7537,
+      "out_of_pitch_projections": 208,
+      "out_of_pitch_rate_pct": 2.69,
+      "frames_all_players_in_pitch": 575,
+      "frames_all_in_pitch_pct": 76.67,
+      "step_jump_m_median": 0.532,
+      "step_jump_m_p95": 5.417,
+      "step_jumps_gt_2m_pct": 12.09,
+      "pitch_assumption_note": "Upstream SoccerPitchConfiguration default 120x70 m (not measured stadium size)."
+    }
+  },
+  {
+    "clip": "SNGS-097",
+    "group": "demo",
+    "video": "datasets\\demo\\SNGS-097\\video.mp4",
+    "device": "cuda",
+    "frames": 750,
+    "elapsed_seconds": 432.45,
+    "player_detection": {
+      "frames_with_players": 750,
+      "coverage_pct": 100.0,
+      "mean_players": 15.98,
+      "min_players": 5,
+      "max_players": 25,
+      "mean_goalkeepers": 0.7,
+      "mean_referees": 0.64
+    },
+    "ball_detection": {
+      "evaluated_frames": 75,
+      "stride": 10,
+      "frames_with_raw_ball": 43,
+      "raw_coverage_pct": 57.33,
+      "frames_with_tracked_ball": 43,
+      "tracked_coverage_pct": 57.33,
+      "max_missing_gap_frames": 6,
+      "mean_raw_detections": 0.84
+    },
+    "player_tracking": {
+      "unique_player_tracks": 86,
+      "mean_track_duration_frames": 121.05,
+      "median_track_duration_frames": 33.5,
+      "tracks_under_10_frames": 29
+    },
+    "team_classification": {
+      "fit_crops": 202,
+      "team_transitions": 10324,
+      "team_flips": 209,
+      "track_team_flip_rate_pct": 2.02
+    },
+    "pitch_and_homography": {
+      "mean_valid_keypoints": 10.03,
+      "min_valid_keypoints": 2,
+      "max_valid_keypoints": 12,
+      "frames_ge_4_keypoints": 747,
+      "ge_4_keypoints_pct": 99.6,
+      "frames_homography_ok": 747,
+      "homography_ok_pct": 99.6,
+      "frames_homography_fail": 3,
+      "reproj_err_px_median": 15.21,
+      "reproj_err_px_p90": 22.71,
+      "total_player_projections": 10366,
+      "in_pitch_projections": 10081,
+      "out_of_pitch_projections": 285,
+      "out_of_pitch_rate_pct": 2.75,
+      "frames_all_players_in_pitch": 683,
+      "frames_all_in_pitch_pct": 91.07,
+      "step_jump_m_median": 0.368,
+      "step_jump_m_p95": 3.406,
+      "step_jumps_gt_2m_pct": 8.77,
+      "pitch_assumption_note": "Upstream SoccerPitchConfiguration default 120x70 m (not measured stadium size)."
+    }
+  },
+  {
+    "clip": "SNGS-187",
+    "group": "demo",
+    "video": "datasets\\demo\\SNGS-187\\video.mp4",
+    "device": "cuda",
+    "frames": 750,
+    "elapsed_seconds": 467.86,
+    "player_detection": {
+      "frames_with_players": 750,
+      "coverage_pct": 100.0,
+      "mean_players": 17.4,
+      "min_players": 12,
+      "max_players": 24,
+      "mean_goalkeepers": 0.0,
+      "mean_referees": 0.57
+    },
+    "ball_detection": {
+      "evaluated_frames": 75,
+      "stride": 10,
+      "frames_with_raw_ball": 37,
+      "raw_coverage_pct": 49.33,
+      "frames_with_tracked_ball": 37,
+      "tracked_coverage_pct": 49.33,
+      "max_missing_gap_frames": 8,
+      "mean_raw_detections": 0.53
+    },
+    "player_tracking": {
+      "unique_player_tracks": 54,
+      "mean_track_duration_frames": 224.04,
+      "median_track_duration_frames": 122.0,
+      "tracks_under_10_frames": 12
+    },
+    "team_classification": {
+      "fit_crops": 220,
+      "team_transitions": 12044,
+      "team_flips": 180,
+      "track_team_flip_rate_pct": 1.49
+    },
+    "pitch_and_homography": {
+      "mean_valid_keypoints": 9.42,
+      "min_valid_keypoints": 0,
+      "max_valid_keypoints": 13,
+      "frames_ge_4_keypoints": 704,
+      "ge_4_keypoints_pct": 93.87,
+      "frames_homography_ok": 704,
+      "homography_ok_pct": 93.87,
+      "frames_homography_fail": 46,
+      "reproj_err_px_median": 14.73,
+      "reproj_err_px_p90": 24.2,
+      "total_player_projections": 11407,
+      "in_pitch_projections": 11320,
+      "out_of_pitch_projections": 87,
+      "out_of_pitch_rate_pct": 0.76,
+      "frames_all_players_in_pitch": 631,
+      "frames_all_in_pitch_pct": 84.13,
+      "step_jump_m_median": 0.431,
+      "step_jump_m_p95": 2.72,
+      "step_jumps_gt_2m_pct": 8.15,
+      "pitch_assumption_note": "Upstream SoccerPitchConfiguration default 120x70 m (not measured stadium size)."
+    }
+  }
+]

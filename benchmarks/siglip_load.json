@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "check": "Real local model and processor load; not frame/video inference",
+  "model": "google/siglip-base-patch16-224",
+  "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+  "parameter_count": 92884224,
+  "seconds": 1.707140999999865,
+  "device": "cpu",
+  "image_size": 224
+}

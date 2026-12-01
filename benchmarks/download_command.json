@@ -1,0 +1,6 @@
+{
+  "command": "python scripts/download_models.py",
+  "exit_code": 2,
+  "status": "BLOCKED",
+  "note": "Repeat run reused pinned SigLIP revision; all model statuses in model_downloads.json"
+}

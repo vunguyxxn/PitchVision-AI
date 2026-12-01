@@ -1,0 +1,793 @@
+{
+  "revision": "325bd4c57ee8e135ab652f3921d274526ada496b",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 4514
+    },
+    {
+      "path": "CHANGES_v1_1.md",
+      "size": 7074
+    },
+    {
+      "path": "CHANGES_v1_2.md",
+      "size": 8959
+    },
+    {
+      "path": "README.md",
+      "size": 3843
+    },
+    {
+      "path": "ball/117092_1st_ball.npz",
+      "size": 127031
+    },
+    {
+      "path": "ball/117092_2nd_ball.npz",
+      "size": 126093
+    },
+    {
+      "path": "ball/117093_1st_ball.npz",
+      "size": 127549
+    },
+    {
+      "path": "ball/117093_2nd_ball.npz",
+      "size": 132493
+    },
+    {
+      "path": "ball/118575_1st_ball.npz",
+      "size": 133733
+    },
+    {
+      "path": "ball/118575_2nd_ball.npz",
+      "size": 134346
+    },
+    {
+      "path": "ball/118576_1st_ball.npz",
+      "size": 134930
+    },
+    {
+      "path": "ball/118576_2nd_ball.npz",
+      "size": 132085
+    },
+    {
+      "path": "ball/118577_1st_ball.npz",
+      "size": 132421
+    },
+    {
+      "path": "ball/118577_2nd_ball.npz",
+      "size": 133112
+    },
+    {
+      "path": "ball/118578_1st_ball.npz",
+      "size": 132205
+    },
+    {
+      "path": "ball/118578_2nd_ball.npz",
+      "size": 131037
+    },
+    {
+      "path": "ball/128057_1st_ball.npz",
+      "size": 124396
+    },
+    {
+      "path": "ball/128057_2nd_ball.npz",
+      "size": 129720
+    },
+    {
+      "path": "ball/128058_1st_ball.npz",
+      "size": 129417
+    },
+    {
+      "path": "ball/128058_2nd_ball.npz",
+      "size": 126015
+    },
+    {
+      "path": "ball/132831_1st_ball.npz",
+      "size": 128160
+    },
+    {
+      "path": "ball/132831_2nd_ball.npz",
+      "size": 127857
+    },
+    {
+      "path": "ball/132877_1st_ball.npz",
+      "size": 126323
+    },
+    {
+      "path": "ball/132877_2nd_ball.npz",
+      "size": 127520
+    },
+    {
+      "path": "bas/117092/117092_12_class_events.json",
+      "size": 443655
+    },
+    {
+      "path": "bas/117093/117093_12_class_events.json",
+      "size": 479053
+    },
+    {
+      "path": "bas/118575/118575_12_class_events.json",
+      "size": 450853
+    },
+    {
+      "path": "bas/118576/118576_12_class_events.json",
+      "size": 452647
+    },
+    {
+      "path": "bas/118577/118577_12_class_events.json",
+      "size": 414027
+    },
+    {
+      "path": "bas/118578/118578_12_class_events.json",
+      "size": 448517
+    },
+    {
+      "path": "bas/128057/128057_12_class_events.json",
+      "size": 411058
+    },
+    {
+      "path": "bas/128058/128058_12_class_events.json",
+      "size": 456501
+    },
+    {
+      "path": "bas/132831/132831_12_class_events.json",
+      "size": 519014
+    },
+    {
+      "path": "bas/132877/132877_12_class_events.json",
+      "size": 484538
+    },
+    {
+      "path": "gsr/117092/117092_1st.json",
+      "size": 2705362626
+    },
+    {
+      "path": "gsr/117092/117092_2nd.json",
+      "size": 2709799141
+    },
+    {
+      "path": "gsr/117093/117093_1st.json",
+      "size": 2712752520
+    },
+    {
+      "path": "gsr/117093/117093_2nd.json",
+      "size": 2830326845
+    },
+    {
+      "path": "gsr/118575/118575_1st.json",
+      "size": 2869270233
+    },
+    {
+      "path": "gsr/118575/118575_2nd.json",
+      "size": 2920919602
+    },
+    {
+      "path": "gsr/118576/118576_1st.json",
+      "size": 2896414584
+    },
+    {
+      "path": "gsr/118576/118576_2nd.json",
+      "size": 2902374064
+    },
+    {
+      "path": "gsr/118577/118577_1st.json",
+      "size": 2884436797
+    },
+    {
+      "path": "gsr/118577/118577_2nd.json",
+      "size": 2885924055
+    },
+    {
+      "path": "gsr/118578/118578_1st.json",
+      "size": 2804617523
+    },
+    {
+      "path": "gsr/118578/118578_2nd.json",
+      "size": 2830548012
+    },
+    {
+      "path": "gsr/128057/128057_1st.json",
+      "size": 2705160738
+    },
+    {
+      "path": "gsr/128057/128057_2nd.json",
+      "size": 2813147822
+    },
+    {
+      "path": "gsr/128058/128058_1st.json",
+      "size": 2753548958
+    },
+    {
+      "path": "gsr/128058/128058_2nd.json",
+      "size": 2704342104
+    },
+    {
+      "path": "gsr/132831/132831_1st.json",
+      "size": 2760497526
+    },
+    {
+      "path": "gsr/132831/132831_2nd.json",
+      "size": 2780482348
+    },
+    {
+      "path": "gsr/132877/132877_1st.json",
+      "size": 2707289504
+    },
+    {
+      "path": "gsr/132877/132877_2nd.json",
+      "size": 2776419619
+    },
+    {
+      "path": "mot/117092.txt",
+      "size": 6245767
+    },
+    {
+      "path": "mot/117093.txt",
+      "size": 6221412
+    },
+    {
+      "path": "mot/118575.txt",
+      "size": 6122283
+    },
+    {
+      "path": "mot/118576.txt",
+      "size": 6231376
+    },
+    {
+      "path": "mot/118577.txt",
+      "size": 6250160
+    },
+    {
+      "path": "mot/118578.txt",
+      "size": 4540066
+    },
+    {
+      "path": "mot/128057.txt",
+      "size": 6218634
+    },
+    {
+      "path": "mot/128058.txt",
+      "size": 6208255
+    },
+    {
+      "path": "mot/132831.txt",
+      "size": 6234307
+    },
+    {
+      "path": "mot/132877.txt",
+      "size": 6208062
+    },
+    {
+      "path": "mot/README.md",
+      "size": 2589
+    },
+    {
+      "path": "mot/clips/117092.mp4",
+      "size": 587873512
+    },
+    {
+      "path": "mot/clips/117093.mp4",
+      "size": 304980773
+    },
+    {
+      "path": "mot/clips/118575.mp4",
+      "size": 287015664
+    },
+    {
+      "path": "mot/clips/118576.mp4",
+      "size": 298409129
+    },
+    {
+      "path": "mot/clips/118577.mp4",
+      "size": 270151489
+    },
+    {
+      "path": "mot/clips/118578.mp4",
+      "size": 294368084
+    },
+    {
+      "path": "mot/clips/128057.mp4",
+      "size": 291142915
+    },
+    {
+      "path": "mot/clips/128058.mp4",
+      "size": 291440428
+    },
+    {
+      "path": "mot/clips/132831.mp4",
+      "size": 604313569
+    },
+    {
+      "path": "mot/clips/132877.mp4",
+      "size": 302437889
+    },
+    {
+      "path": "raw/117092/117092_12_class_events.json",
+      "size": 529342
+    },
+    {
+      "path": "raw/117092/117092_camera_intrinsics.npz",
+      "size": 1996
+    },
+    {
+      "path": "raw/117092/117092_homography.npy",
+      "size": 200
+    },
+    {
+      "path": "raw/117092/117092_keypoints.json",
+      "size": 3624
+    },
+    {
+      "path": "raw/117092/117092_mapx.npy",
+      "size": 29276288
+    },
+    {
+      "path": "raw/117092/117092_mapy.npy",
+      "size": 14638208
+    },
+    {
+      "path": "raw/117092/117092_padding_info.csv",
+      "size": 153
+    },
+    {
+      "path": "raw/117092/117092_player_nodes.csv",
+      "size": 816079
+    },
+    {
+      "path": "raw/117092/117092_tracker_box_data.xml",
+      "size": 318185653
+    },
+    {
+      "path": "raw/117092/117092_tracker_box_metadata.xml",
+      "size": 25330
+    },
+    {
+      "path": "raw/117093/117093_12_class_events.json",
+      "size": 383084
+    },
+    {
+      "path": "raw/117093/117093_camera_intrinsics.npz",
+      "size": 1996
+    },
+    {
+      "path": "raw/117093/117093_homography.npy",
+      "size": 200
+    },
+    {
+      "path": "raw/117093/117093_keypoints.json",
+      "size": 3852
+    },
+    {
+      "path": "raw/117093/117093_mapx.npy",
+      "size": 17694848
+    },
+    {
+      "path": "raw/117093/117093_mapy.npy",
+      "size": 8847488
+    },
+    {
+      "path": "raw/117093/117093_padding_info.csv",
+      "size": 154
+    },
+    {
+      "path": "raw/117093/117093_player_nodes.csv",
+      "size": 550228
+    },
+    {
+      "path": "raw/117093/117093_tracker_box_data.xml",
+      "size": 216067470
+    },
+    {
+      "path": "raw/117093/117093_tracker_box_metadata.xml",
+      "size": 14079
+    },
+    {
+      "path": "raw/118575/118575_12_class_events.json",
+      "size": 358493
+    },
+    {
+      "path": "raw/118575/118575_camera_intrinsics.npz",
+      "size": 1996
+    },
+    {
+      "path": "raw/118575/118575_homography.npy",
+      "size": 200
+    },
+    {
+      "path": "raw/118575/118575_keypoints.json",
+      "size": 3604
+    },
+    {
+      "path": "raw/118575/118575_mapx.npy",
+      "size": 17694848
+    },
+    {
+      "path": "raw/118575/118575_mapy.npy",
+      "size": 8847488
+    },
+    {
+      "path": "raw/118575/118575_padding_info.csv",
+      "size": 155
+    },
+    {
+      "path": "raw/118575/118575_player_nodes.csv",
+      "size": 542746
+    },
+    {
+      "path": "raw/118575/118575_tracker_box_data.xml",
+      "size": 227514261
+    },
+    {
+      "path": "raw/118575/118575_tracker_box_metadata.xml",
+      "size": 14560
+    },
+    {
+      "path": "raw/118576/118576_12_class_events.json",
+      "size": 362378
+    },
+    {
+      "path": "raw/118576/118576_camera_intrinsics.npz",
+      "size": 1996
+    },
+    {
+      "path": "raw/118576/118576_homography.npy",
+      "size": 200
+    },
+    {
+      "path": "raw/118576/118576_keypoints.json",
+      "size": 3604
+    },
+    {
+      "path": "raw/118576/118576_mapx.npy",
+      "size": 17694848
+    },
+    {
+      "path": "raw/118576/118576_mapy.npy",
+      "size": 8847488
+    },
+    {
+      "path": "raw/118576/118576_padding_info.csv",
+      "size": 154
+    },
+    {
+      "path": "raw/118576/118576_player_nodes.csv",
+      "size": 524965
+    },
+    {
+      "path": "raw/118576/118576_tracker_box_data.xml",
+      "size": 228509870
+    },
+    {
+      "path": "raw/118576/118576_tracker_box_metadata.xml",
+      "size": 15985
+    },
+    {
+      "path": "raw/118577/118577_12_class_events.json",
+      "size": 330414
+    },
+    {
+      "path": "raw/118577/118577_camera_intrinsics.npz",
+      "size": 1996
+    },
+    {
+      "path": "raw/118577/118577_homography.npy",
+      "size": 200
+    },
+    {
+      "path": "raw/118577/118577_keypoints.json",
+      "size": 3604
+    },
+    {
+      "path": "raw/118577/118577_mapx.npy",
+      "size": 17694848
+    },
+    {
+      "path": "raw/118577/118577_mapy.npy",
+      "size": 8847488
+    },
+    {
+      "path": "raw/118577/118577_padding_info.csv",
+      "size": 154
+    },
+    {
+      "path": "raw/118577/118577_player_nodes.csv",
+      "size": 536321
+    },
+    {
+      "path": "raw/118577/118577_tracker_box_data.xml",
+      "size": 227209191
+    },
+    {
+      "path": "raw/118577/118577_tracker_box_metadata.xml",
+      "size": 20294
+    },
+    {
+      "path": "raw/118578/118578_12_class_events.json",
+      "size": 356278
+    },
+    {
+      "path": "raw/118578/118578_camera_intrinsics.npz",
+      "size": 1996
+    },
+    {
+      "path": "raw/118578/118578_homography.npy",
+      "size": 200
+    },
+    {
+      "path": "raw/118578/118578_keypoints.json",
+      "size": 3604
+    },
+    {
+      "path": "raw/118578/118578_mapx.npy",
+      "size": 17694848
+    },
+    {
+      "path": "raw/118578/118578_mapy.npy",
+      "size": 8847488
+    },
+    {
+      "path": "raw/118578/118578_padding_info.csv",
+      "size": 154
+    },
+    {
+      "path": "raw/118578/118578_player_nodes.csv",
+      "size": 515817
+    },
+    {
+      "path": "raw/118578/118578_tracker_box_data.xml",
+      "size": 221920987
+    },
+    {
+      "path": "raw/118578/118578_tracker_box_metadata.xml",
+      "size": 15680
+    },
+    {
+      "path": "raw/128057/128057_12_class_events.json",
+      "size": 327947
+    },
+    {
+      "path": "raw/128057/128057_camera_intrinsics.npz",
+      "size": 1996
+    },
+    {
+      "path": "raw/128057/128057_homography.npy",
+      "size": 200
+    },
+    {
+      "path": "raw/128057/128057_keypoints.json",
+      "size": 3604
+    },
+    {
+      "path": "raw/128057/128057_mapx.npy",
+      "size": 17694848
+    },
+    {
+      "path": "raw/128057/128057_mapy.npy",
+      "size": 8847488
+    },
+    {
+      "path": "raw/128057/128057_padding_info.csv",
+      "size": 154
+    },
+    {
+      "path": "raw/128057/128057_player_nodes.csv",
+      "size": 499041
+    },
+    {
+      "path": "raw/128057/128057_tracker_box_data.xml",
+      "size": 215938962
+    },
+    {
+      "path": "raw/128057/128057_tracker_box_metadata.xml",
+      "size": 13500
+    },
+    {
+      "path": "raw/128058/128058_12_class_events.json",
+      "size": 367030
+    },
+    {
+      "path": "raw/128058/128058_camera_intrinsics.npz",
+      "size": 1996
+    },
+    {
+      "path": "raw/128058/128058_homography.npy",
+      "size": 200
+    },
+    {
+      "path": "raw/128058/128058_keypoints.json",
+      "size": 3604
+    },
+    {
+      "path": "raw/128058/128058_mapx.npy",
+      "size": 17694848
+    },
+    {
+      "path": "raw/128058/128058_mapy.npy",
+      "size": 8847488
+    },
+    {
+      "path": "raw/128058/128058_padding_info.csv",
+      "size": 155
+    },
+    {
+      "path": "raw/128058/128058_player_nodes.csv",
+      "size": 549435
+    },
+    {
+      "path": "raw/128058/128058_tracker_box_data.xml",
+      "size": 214784120
+    },
+    {
+      "path": "raw/128058/128058_tracker_box_metadata.xml",
+      "size": 15370
+    },
+    {
+      "path": "raw/132831/132831_12_class_events.json",
+      "size": 535139
+    },
+    {
+      "path": "raw/132831/132831_8_class_events.json",
+      "size": 37689
+    },
+    {
+      "path": "raw/132831/132831_camera_intrinsics.npz",
+      "size": 1996
+    },
+    {
+      "path": "raw/132831/132831_homography.npy",
+      "size": 200
+    },
+    {
+      "path": "raw/132831/132831_keypoints.json",
+      "size": 2832
+    },
+    {
+      "path": "raw/132831/132831_mapx.npy",
+      "size": 23101568
+    },
+    {
+      "path": "raw/132831/132831_mapy.npy",
+      "size": 11550848
+    },
+    {
+      "path": "raw/132831/132831_padding_info.csv",
+      "size": 153
+    },
+    {
+      "path": "raw/132831/132831_player_nodes.csv",
+      "size": 865074
+    },
+    {
+      "path": "raw/132831/132831_tracker_box_data.xml",
+      "size": 220041395
+    },
+    {
+      "path": "raw/132831/132831_tracker_box_metadata.xml",
+      "size": 7568
+    },
+    {
+      "path": "raw/132877/132877_12_class_events.json",
+      "size": 464709
+    },
+    {
+      "path": "raw/132877/132877_8_class_events.json",
+      "size": 27662
+    },
+    {
+      "path": "raw/132877/132877_camera_intrinsics.npz",
+      "size": 1996
+    },
+    {
+      "path": "raw/132877/132877_homography.npy",
+      "size": 200
+    },
+    {
+      "path": "raw/132877/132877_keypoints.json",
+      "size": 3604
+    },
+    {
+      "path": "raw/132877/132877_mapx.npy",
+      "size": 17760384
+    },
+    {
+      "path": "raw/132877/132877_mapy.npy",
+      "size": 8880256
+    },
+    {
+      "path": "raw/132877/132877_padding_info.csv",
+      "size": 154
+    },
+    {
+      "path": "raw/132877/132877_player_nodes.csv",
+      "size": 735757
+    },
+    {
+      "path": "raw/132877/132877_tracker_box_data.xml",
+      "size": 221486392
+    },
+    {
+      "path": "raw/132877/132877_tracker_box_metadata.xml",
+      "size": 6677
+    },
+    {
+      "path": "videos/117092/117092_panorama_1st_half.mp4",
+      "size": 6687957167
+    },
+    {
+      "path": "videos/117092/117092_panorama_2nd_half.mp4",
+      "size": 6690296959
+    },
+    {
+      "path": "videos/117093/117093_panorama_1st_half.mp4",
+      "size": 3346094631
+    },
+    {
+      "path": "videos/117093/117093_panorama_2nd_half.mp4",
+      "size": 3481770525
+    },
+    {
+      "path": "videos/118575/118575_panorama_1st_half.mp4",
+      "size": 3550087937
+    },
+    {
+      "path": "videos/118575/118575_panorama_2nd_half.mp4",
+      "size": 3637099121
+    },
+    {
+      "path": "videos/118576/118576_panorama_1st_half.mp4",
+      "size": 3595377090
+    },
+    {
+      "path": "videos/118576/118576_panorama_2nd_half.mp4",
+      "size": 3593793401
+    },
+    {
+      "path": "videos/118577/118577_panorama_1st_half.mp4",
+      "size": 3576120841
+    },
+    {
+      "path": "videos/118577/118577_panorama_2nd_half.mp4",
+      "size": 3587354333
+    },
+    {
+      "path": "videos/118578/118578_panorama_1st_half.mp4",
+      "size": 3474245098
+    },
+    {
+      "path": "videos/118578/118578_panorama_2nd_half.mp4",
+      "size": 3497908967
+    },
+    {
+      "path": "videos/128057/128057_panorama_1st_half.mp4",
+      "size": 3312813154
+    },
+    {
+      "path": "videos/128057/128057_panorama_2nd_half.mp4",
+      "size": 3450936711
+    },
+    {
+      "path": "videos/128058/128058_panorama_1st_half.mp4",
+      "size": 3415425745
+    },
+    {
+      "path": "videos/128058/128058_panorama_2nd_half.mp4",
+      "size": 3319164113
+    },
+    {
+      "path": "videos/132831/132831_panorama_1st_half.mp4",
+      "size": 6833879213
+    },
+    {
+      "path": "videos/132831/132831_panorama_2nd_half.mp4",
+      "size": 6892172789
+    },
+    {
+      "path": "videos/132877/132877_panorama_1st_half.mp4",
+      "size": 3318123957
+    },
+    {
+      "path": "videos/132877/132877_panorama_2nd_half.mp4",
+      "size": 3419930605
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+[
+  {
+    "sequence": "SNGS-021",
+    "group": "demo",
+    "repo": "SoccerNet/SN-GSR-2024",
+    "revision": "3cc710eb6d53a23350a3d2863311c1c0a2e645d7",
+    "archive": "valid.zip",
+    "info": {
+      "version": "1.3",
+      "game_id": "2",
+      "id": "021",
+      "num_tracklets": "25",
+      "action_position": "82617",
+      "action_class": "Kick-off",
+      "visibility": "visible",
+      "game_time_start": "1 - 01:16",
+      "game_time_stop": "1 - 01:46",
+      "clip_start": "76000",
+      "clip_stop": "106000",
+      "name": "SNGS-021",
+      "im_dir": "img1",
+      "frame_rate": 25,
+      "seq_length": 750,
+      "im_ext": ".jpg"
+    },
+    "video": "datasets\\demo\\SNGS-021\\video.mp4",
+    "video_sha256": "a6b62d28d9c2cee9720b7bdd83fe0780cfc564e83d097850842b95cfee7a2606",
+    "labels_sha256": "b0cc0802499a6e5e7b80ef8b76b27c4f9757c49feccb2d3f72971e5b3c0d4e7f",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "container_frames": 750,
+    "decoded_frames": 750,
+    "duration_seconds": 30.0,
+    "encode": "libx264 crf16 preset slow yuv420p, 25 fps CFR from original JPEGs",
+    "frame_map": "frame N (1-based GSR image) == decoded index N-1, t=(N-1)/25 s",
+    "cut_screening": {
+      "thresholds": {
+        "hist": 0.35,
+        "grey": 30.0
+      },
+      "flagged": [],
+      "max_hist": 0.1253,
+      "max_grey": 7.98,
+      "top_hist": [
+        {
+          "frame": 313,
+          "hist": 0.1253,
+          "grey": 6.82
+        },
+        {
+          "frame": 314,
+          "hist": 0.1218,
+          "grey": 6.26
+        },
+        {
+          "frame": 325,
+          "hist": 0.12,
+          "grey": 4.66
+        },
+        {
+          "frame": 530,
+          "hist": 0.12,
+          "grey": 3.39
+        },
+        {
+          "frame": 315,
+          "hist": 0.1199,
+          "grey": 5.52
+        }
+      ]
+    },
+    "contact_sheet": "outputs\\broadcast_contacts\\SNGS-021-full.jpg",
+    "decode_check": "PASS",
+    "use_scope": "private_noncommercial_research; no footage redistribution or public demo",
+    "terms_source": "https://www.soccer-net.org/faq"
+  },
+  {
+    "sequence": "SNGS-040",
+    "group": "challenge",
+    "repo": "SoccerNet/SN-GSR-2024",
+    "revision": "3cc710eb6d53a23350a3d2863311c1c0a2e645d7",
+    "archive": "valid.zip",
+    "info": {
+      "version": "1.3",
+      "game_id": "3",
+      "id": "040",
+      "num_tracklets": "25",
+      "action_position": "505418",
+      "action_class": "Corner",
+      "visibility": "visible",
+      "game_time_start": "1 - 08:19",
+      "game_time_stop": "1 - 08:49",
+      "clip_start": "499000",
+      "clip_stop": "529000",
+      "name": "SNGS-040",
+      "im_dir": "img1",
+      "frame_rate": 25,
+      "seq_length": 750,
+      "im_ext": ".jpg"
+    },
+    "video": "datasets\\challenge\\SNGS-040\\video.mp4",
+    "video_sha256": "fa12b40b8f88b4d86cf377a45f17464606f72fe4917fc5ced5ca726ace958092",
+    "labels_sha256": "493278b4fa0fa59def71e06830c1bd3b929a82cfae14c3ac48d3167d61ec1f41",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "container_frames": 750,
+    "decoded_frames": 750,
+    "duration_seconds": 30.0,
+    "encode": "libx264 crf16 preset slow yuv420p, 25 fps CFR from original JPEGs",
+    "frame_map": "frame N (1-based GSR image) == decoded index N-1, t=(N-1)/25 s",
+    "cut_screening": {
+      "thresholds": {
+        "hist": 0.35,
+        "grey": 30.0
+      },
+      "flagged": [],
+      "max_hist": 0.1926,
+      "max_grey": 11.6,
+      "top_hist": [
+        {
+          "frame": 452,
+          "hist": 0.1926,
+          "grey": 3.75
+        },
+        {
+          "frame": 516,
+          "hist": 0.1571,
+          "grey": 8.79
+        },
+        {
+          "frame": 517,
+          "hist": 0.1536,
+          "grey": 9.02
+        },
+        {
+          "frame": 207,
+          "hist": 0.1489,
+          "grey": 10.15
+        },
+        {
+          "frame": 408,
+          "hist": 0.1447,
+          "grey": 5.62
+        }
+      ]
+    },
+    "contact_sheet": "outputs\\broadcast_contacts\\SNGS-040-full.jpg",
+    "decode_check": "PASS",
+    "use_scope": "private_noncommercial_research; no footage redistribution or public demo",
+    "terms_source": "https://www.soccer-net.org/faq"
+  },
+  {
+    "sequence": "SNGS-060",
+    "group": "demo",
+    "repo": "SoccerNet/SN-GSR-2024",
+    "revision": "3cc710eb6d53a23350a3d2863311c1c0a2e645d7",
+    "archive": "train.zip",
+    "info": {
+      "version": "1.3",
+      "game_id": "4",
+      "id": "060",
+      "num_tracklets": "26",
+      "action_position": "895",
+      "action_class": "Kick-off",
+      "visibility": "visible",
+      "game_time_start": "1 - 00:00",
+      "game_time_stop": "1 - 00:30",
+      "clip_start": "0",
+      "clip_stop": "30000",
+      "name": "SNGS-060",
+      "im_dir": "img1",
+      "frame_rate": 25,
+      "seq_length": 750,
+      "im_ext": ".jpg"
+    },
+    "video": "datasets\\demo\\SNGS-060\\video.mp4",
+    "video_sha256": "58c6179f0f4b9a88037ce33b687d93aed8924c5582f636b61a48b0af5fe18739",
+    "labels_sha256": "e8412eb3707195292502dfd84fdddb131f4bbc627ba5550f98f6c2ee3ace55c6",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "container_frames": 750,
+    "decoded_frames": 750,
+    "duration_seconds": 30.0,
+    "encode": "libx264 crf16 preset slow yuv420p, 25 fps CFR from original JPEGs",
+    "frame_map": "frame N (1-based GSR image) == decoded index N-1, t=(N-1)/25 s",
+    "cut_screening": {
+      "thresholds": {
+        "hist": 0.35,
+        "grey": 30.0
+      },
+      "flagged": [],
+      "max_hist": 0.1312,
+      "max_grey": 9.39,
+      "top_hist": [
+        {
+          "frame": 448,
+          "hist": 0.1312,
+          "grey": 5.36
+        },
+        {
+          "frame": 447,
+          "hist": 0.1237,
+          "grey": 5.41
+        },
+        {
+          "frame": 8,
+          "hist": 0.1202,
+          "grey": 0.69
+        },
+        {
+          "frame": 259,
+          "hist": 0.1197,
+          "grey": 3.4
+        },
+        {
+          "frame": 444,
+          "hist": 0.1197,
+          "grey": 5.25
+        }
+      ]
+    },
+    "contact_sheet": "outputs\\broadcast_contacts\\SNGS-060-full.jpg",
+    "decode_check": "PASS",
+    "use_scope": "private_noncommercial_research; no footage redistribution or public demo",
+    "terms_source": "https://www.soccer-net.org/faq"
+  },
+  {
+    "sequence": "SNGS-078",
+    "group": "demo",
+    "repo": "SoccerNet/SN-GSR-2024",
+    "revision": "3cc710eb6d53a23350a3d2863311c1c0a2e645d7",
+    "archive": "valid.zip",
+    "info": {
+      "version": "1.3",
+      "game_id": "5",
+      "id": "078",
+      "num_tracklets": "26",
+      "action_position": "298091",
+      "action_class": "Clearance",
+      "visibility": "visible",
+      "game_time_start": "1 - 04:52",
+      "game_time_stop": "1 - 05:22",
+      "clip_start": "292000",
+      "clip_stop": "322000",
+      "name": "SNGS-078",
+      "im_dir": "img1",
+      "frame_rate": 25,
+      "seq_length": 750,
+      "im_ext": ".jpg"
+    },
+    "video": "datasets\\demo\\SNGS-078\\video.mp4",
+    "video_sha256": "c1f7f02cbe67c80123c4fb9e25bf0ce0ce2fd619fd2b02c429e5ed9dfbbb91d4",
+    "labels_sha256": "be6fc21dcce6cb6175f4f3a2d387ba1766721f026b412970ae809ff5a72c9560",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "container_frames": 750,
+    "decoded_frames": 750,
+    "duration_seconds": 30.0,
+    "encode": "libx264 crf16 preset slow yuv420p, 25 fps CFR from original JPEGs",
+    "frame_map": "frame N (1-based GSR image) == decoded index N-1, t=(N-1)/25 s",
+    "cut_screening": {
+      "thresholds": {
+        "hist": 0.35,
+        "grey": 30.0
+      },
+      "flagged": [],
+      "max_hist": 0.1251,
+      "max_grey": 13.93,
+      "top_hist": [
+        {
+          "frame": 139,
+          "hist": 0.1251,
+          "grey": 6.04
+        },
+        {
+          "frame": 31,
+          "hist": 0.1248,
+          "grey": 5.83
+        },
+        {
+          "frame": 540,
+          "hist": 0.124,
+          "grey": 5.09
+        },
+        {
+          "frame": 548,
+          "hist": 0.1235,
+          "grey": 5.05
+        },
+        {
+          "frame": 10,
+          "hist": 0.1228,
+          "grey": 4.3
+        }
+      ]
+    },
+    "contact_sheet": "outputs\\broadcast_contacts\\SNGS-078-full.jpg",
+    "decode_check": "PASS",
+    "use_scope": "private_noncommercial_research; no footage redistribution or public demo",
+    "terms_source": "https://www.soccer-net.org/faq"
+  },
+  {
+    "sequence": "SNGS-097",
+    "group": "demo",
+    "repo": "SoccerNet/SN-GSR-2024",
+    "revision": "3cc710eb6d53a23350a3d2863311c1c0a2e645d7",
+    "archive": "train.zip",
+    "info": {
+      "version": "1.3",
+      "game_id": "6",
+      "id": "097",
+      "num_tracklets": "22",
+      "action_position": "372994",
+      "action_class": "Shots on target",
+      "visibility": "visible",
+      "game_time_start": "1 - 05:57",
+      "game_time_stop": "1 - 06:27",
+      "clip_start": "357000",
+      "clip_stop": "387000",
+      "name": "SNGS-097",
+      "im_dir": "img1",
+      "frame_rate": 25,
+      "seq_length": 750,
+      "im_ext": ".jpg"
+    },
+    "video": "datasets\\demo\\SNGS-097\\video.mp4",
+    "video_sha256": "a502560112f429d9b7de35572d683294ff3706c1311f3049e5db1ddddf421fb7",
+    "labels_sha256": "f305e97c278a3f309be04cad4f4f1678cc5cad86c1d1663aca2c186b980b75cf",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "container_frames": 750,
+    "decoded_frames": 750,
+    "duration_seconds": 30.0,
+    "encode": "libx264 crf16 preset slow yuv420p, 25 fps CFR from original JPEGs",
+    "frame_map": "frame N (1-based GSR image) == decoded index N-1, t=(N-1)/25 s",
+    "cut_screening": {
+      "thresholds": {
+        "hist": 0.35,
+        "grey": 30.0
+      },
+      "flagged": [],
+      "max_hist": 0.1433,
+      "max_grey": 7.3,
+      "top_hist": [
+        {
+          "frame": 712,
+          "hist": 0.1433,
+          "grey": 7.3
+        },
+        {
+          "frame": 459,
+          "hist": 0.125,
+          "grey": 3.67
+        },
+        {
+          "frame": 84,
+          "hist": 0.1234,
+          "grey": 2.43
+        },
+        {
+          "frame": 601,
+          "hist": 0.1226,
+          "grey": 1.39
+        },
+        {
+          "frame": 616,
+          "hist": 0.1216,
+          "grey": 1.08
+        }
+      ]
+    },
+    "contact_sheet": "outputs\\broadcast_contacts\\SNGS-097-full.jpg",
+    "decode_check": "PASS",
+    "use_scope": "private_noncommercial_research; no footage redistribution or public demo",
+    "terms_source": "https://www.soccer-net.org/faq"
+  },
+  {
+    "sequence": "SNGS-187",
+    "group": "demo",
+    "repo": "SoccerNet/SN-GSR-2024",
+    "revision": "3cc710eb6d53a23350a3d2863311c1c0a2e645d7",
+    "archive": "test.zip",
+    "info": {
+      "version": "1.3",
+      "game_id": "11",
+      "id": "187",
+      "num_tracklets": "24",
+      "action_position": "58534",
+      "action_class": "Corner",
+      "visibility": "visible",
+      "game_time_start": "1 - 00:52",
+      "game_time_stop": "1 - 01:22",
+      "clip_start": "52000",
+      "clip_stop": "82000",
+      "name": "SNGS-187",
+      "im_dir": "img1",
+      "frame_rate": 25,
+      "seq_length": 750,
+      "im_ext": ".jpg"
+    },
+    "video": "datasets\\demo\\SNGS-187\\video.mp4",
+    "video_sha256": "eab77088dc7669227f570da518001bf5a74b9fef16bfe924d73994448c9438bc",
+    "labels_sha256": "35381c56274524da4686a1255eccd044512c01b25ec939f11f62daa431551e4e",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "container_frames": 750,
+    "decoded_frames": 750,
+    "duration_seconds": 30.0,
+    "encode": "libx264 crf16 preset slow yuv420p, 25 fps CFR from original JPEGs",
+    "frame_map": "frame N (1-based GSR image) == decoded index N-1, t=(N-1)/25 s",
+    "cut_screening": {
+      "thresholds": {
+        "hist": 0.35,
+        "grey": 30.0
+      },
+      "flagged": [],
+      "max_hist": 0.1158,
+      "max_grey": 5.12,
+      "top_hist": [
+        {
+          "frame": 705,
+          "hist": 0.1158,
+          "grey": 1.6
+        },
+        {
+          "frame": 214,
+          "hist": 0.1139,
+          "grey": 2.8
+        },
+        {
+          "frame": 230,
+          "hist": 0.1122,
+          "grey": 2.7
+        },
+        {
+          "frame": 210,
+          "hist": 0.112,
+          "grey": 2.97
+        },
+        {
+          "frame": 226,
+          "hist": 0.1117,
+          "grey": 3.0
+        }
+      ]
+    },
+    "contact_sheet": "outputs\\broadcast_contacts\\SNGS-187-full.jpg",
+    "decode_check": "PASS",
+    "use_scope": "private_noncommercial_research; no footage redistribution or public demo",
+    "terms_source": "https://www.soccer-net.org/faq"
+  }
+]

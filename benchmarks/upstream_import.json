@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "check": "Unmodified upstream example import and six-mode enumeration only; NOT inference",
+  "modes": [
+    "PITCH_DETECTION",
+    "PLAYER_DETECTION",
+    "BALL_DETECTION",
+    "PLAYER_TRACKING",
+    "TEAM_CLASSIFICATION",
+    "RADAR"
+  ],
+  "seconds": 17.902144200001203
+}

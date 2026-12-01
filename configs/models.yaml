@@ -1,0 +1,76 @@
+schema_version: 1
+upstream:
+  url: https://github.com/roboflow/sports
+  commit: e93359011b2b968a5ef0465613bf6a34f098c885
+  branch: main
+models:
+  player:
+    path: models/football-player-detection.pt
+    source: https://drive.google.com/uc?id=17PXFNlx-jI7VjVo_vQnB1sONjRyvoB-q
+    architecture: YOLOv8 (notebook trains yolov8x; downloaded checkpoint unverified)
+    classes: {0: ball, 1: goalkeeper, 2: player, 3: referee}
+    inference_imgsz: 1280
+    format: pytorch_checkpoint
+    api_key_required: false
+    license_status: upstream_demo_declares_agpl_private_evaluation_only
+    license_basis: pinned soccer README license section and official setup.sh artifact link
+    per_file_notice: not supplied upstream
+    use_scope: private_local_noncommercial_evaluation
+    redistribution_cleared: false
+    download_allowed: true
+  ball:
+    path: models/football-ball-detection.pt
+    source: https://drive.google.com/uc?id=1isw4wx-MK9h9LMr36VvIWlJD6ppUvw7V
+    architecture: YOLOv8 (notebook trains yolov8x; downloaded checkpoint unverified)
+    classes: {0: ball}
+    inference_imgsz: 640
+    format: pytorch_checkpoint
+    api_key_required: false
+    license_status: upstream_demo_declares_agpl_private_evaluation_only
+    license_basis: pinned soccer README license section and official setup.sh artifact link
+    per_file_notice: not supplied upstream
+    use_scope: private_local_noncommercial_evaluation
+    redistribution_cleared: false
+    download_allowed: true
+  pitch:
+    path: models/football-pitch-detection.pt
+    source: https://drive.google.com/uc?id=1Ma5Kt86tgpdjCTKfum79YMgNnSjcoOyf
+    architecture: YOLOv8 pose (notebook trains yolov8x-pose; checkpoint unverified)
+    classes: null
+    expected_keypoints: 32
+    inference_imgsz: null
+    format: pytorch_checkpoint
+    api_key_required: false
+    license_status: upstream_demo_declares_agpl_private_evaluation_only
+    license_basis: pinned soccer README license section and official setup.sh artifact link
+    per_file_notice: not supplied upstream
+    use_scope: private_local_noncommercial_evaluation
+    redistribution_cleared: false
+    download_allowed: true
+  team_features:
+    path: models/siglip-base-patch16-224
+    source: https://huggingface.co/google/siglip-base-patch16-224
+    revision: 7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed
+    architecture: SigLIP base patch16
+    input_size: [224, 224]
+    classes: null
+    format: safetensors
+    api_key_required: false
+    license: Apache-2.0
+    license_status: verified_model_card
+    download_allowed: true
+pnlcalib:
+  repo_url: https://github.com/mguti97/PnLCalib
+  local_checkout: E:/PitchVision-References/PnLCalib
+  commit: 42088864170f75ea02e76d20e9a9a1db59edb3e3
+  code_license: GPL-2.0-or-later
+  weights_license: CC BY 4.0
+  weights:
+    kp:
+      path: models/pnlcalib/SV_kp
+      source: https://github.com/mguti97/PnLCalib/releases/download/v1.0.0/SV_kp
+      sha256: 7ea78fa76aaf94976a8eca428d6e3c59697a93430cba1a4603e20284b61f5113
+    lines:
+      path: models/pnlcalib/SV_lines
+      source: https://github.com/mguti97/PnLCalib/releases/download/v1.0.0/SV_lines
+      sha256: d72f4ed71734a2e3df9fa084f666e9b8adaef21bf69bac8952d6d3f970ff7455

@@ -1,0 +1,206 @@
+[
+  {
+    "match_id": "117093",
+    "dataset": "atomscott/soccertrack-v2",
+    "release": "v1.2",
+    "revision": "325bd4c57ee8e135ab652f3921d274526ada496b",
+    "source_video": "mot/clips/117093.mp4",
+    "source_gt": "mot/117093.txt",
+    "source_video_sha256": "dfe2260aaed37dacc98204b76f6f8e0f31604f8e7342926b6586e677abc91e43",
+    "source_gt_sha256": "f081ed8f4c7feb76e0fb0982c645fe6ae2039cf69bf2ffeaa787896fa01e2331",
+    "output_video_sha256": "7c62e061d2d8e17ce46214fb4cfe910fd2b5afe7b052a648fcedc2a707d4f889",
+    "output_gt_sha256": "0a7101e8b5154d77349d0262036635559b01b863075e50472edb0477eafc3be9",
+    "source_metadata": {
+      "fps": 25.0,
+      "frame_count": 5976,
+      "width": 4096,
+      "height": 1080,
+      "duration_seconds": 239.04,
+      "decoded_frames": null
+    },
+    "ground_truth": {
+      "frame_base": 0,
+      "unique_ids": 22,
+      "annotated_frames": 5976,
+      "rows": 131472,
+      "boxes_per_frame_min": 22,
+      "boxes_per_frame_max": 22
+    },
+    "output_metadata": {
+      "fps": 25.0,
+      "frame_count": 800,
+      "width": 4096,
+      "height": 1080,
+      "duration_seconds": 32.0,
+      "decoded_frames": 800
+    },
+    "source_start_frame": 2500,
+    "source_end_frame_exclusive": 3300,
+    "frame_map": "frame_map.json",
+    "source_and_output_frame_base": 0,
+    "timestamp_rule": "frame_index / 25 seconds from first decoded frame; source index = start + clip index",
+    "spatial_transform": "identity; no crop/resize",
+    "visual_alignment_checks": [
+      {
+        "clip_frame": 0,
+        "source_frame": 2500,
+        "mean_absolute_pixel_difference": 1.408753514289856
+      },
+      {
+        "clip_frame": 400,
+        "source_frame": 2900,
+        "mean_absolute_pixel_difference": 2.9143340587615967
+      },
+      {
+        "clip_frame": 799,
+        "source_frame": 3299,
+        "mean_absolute_pixel_difference": 1.8444643020629883
+      }
+    ],
+    "license": "CC BY 4.0",
+    "attribution": "datasets/ATTRIBUTION.md",
+    "gt_scope": "MOT player/goalkeeper boxes and IDs only; no ball/referee/team/pitch GT",
+    "full_match_offset": null,
+    "limitations": [
+      "MOT clip to full-match offset undocumented; do not attach gsr/ball/bas by assumption",
+      "Frame correspondence verified; annotation box accuracy still requires visual review"
+    ],
+    "status": "PASS"
+  },
+  {
+    "match_id": "118575",
+    "dataset": "atomscott/soccertrack-v2",
+    "release": "v1.2",
+    "revision": "325bd4c57ee8e135ab652f3921d274526ada496b",
+    "source_video": "mot/clips/118575.mp4",
+    "source_gt": "mot/118575.txt",
+    "source_video_sha256": "ebe265c968e3ae31957e067b433969d6a2dd753a722e6a4230cdcd6f0c095e36",
+    "source_gt_sha256": "bf6c6d38e697d6cf9a4e045a7af2e8d33f7a99146517d10213852c9f556f0936",
+    "output_video_sha256": "f318c8f82c0362de9dfe22ca499c0ab396f29248a947f3efb12f348e6372b5b3",
+    "output_gt_sha256": "ab4fa5ff92371d4dbc13f4adab51953684d2729a0c09e136772378fd4dd83ed2",
+    "source_metadata": {
+      "fps": 25.0,
+      "frame_count": 6000,
+      "width": 4096,
+      "height": 1080,
+      "duration_seconds": 240.0,
+      "decoded_frames": null
+    },
+    "ground_truth": {
+      "frame_base": 0,
+      "unique_ids": 22,
+      "annotated_frames": 6000,
+      "rows": 132000,
+      "boxes_per_frame_min": 22,
+      "boxes_per_frame_max": 22
+    },
+    "output_metadata": {
+      "fps": 25.0,
+      "frame_count": 800,
+      "width": 4096,
+      "height": 1080,
+      "duration_seconds": 32.0,
+      "decoded_frames": 800
+    },
+    "source_start_frame": 500,
+    "source_end_frame_exclusive": 1300,
+    "frame_map": "frame_map.json",
+    "source_and_output_frame_base": 0,
+    "timestamp_rule": "frame_index / 25 seconds from first decoded frame; source index = start + clip index",
+    "spatial_transform": "identity; no crop/resize",
+    "visual_alignment_checks": [
+      {
+        "clip_frame": 0,
+        "source_frame": 500,
+        "mean_absolute_pixel_difference": 1.4262245893478394
+      },
+      {
+        "clip_frame": 400,
+        "source_frame": 900,
+        "mean_absolute_pixel_difference": 2.3950085639953613
+      },
+      {
+        "clip_frame": 799,
+        "source_frame": 1299,
+        "mean_absolute_pixel_difference": 1.3011764287948608
+      }
+    ],
+    "license": "CC BY 4.0",
+    "attribution": "datasets/ATTRIBUTION.md",
+    "gt_scope": "MOT player/goalkeeper boxes and IDs only; no ball/referee/team/pitch GT",
+    "full_match_offset": null,
+    "limitations": [
+      "MOT clip to full-match offset undocumented; do not attach gsr/ball/bas by assumption",
+      "Frame correspondence verified; annotation box accuracy still requires visual review"
+    ],
+    "status": "PASS"
+  },
+  {
+    "match_id": "118576",
+    "dataset": "atomscott/soccertrack-v2",
+    "release": "v1.2",
+    "revision": "325bd4c57ee8e135ab652f3921d274526ada496b",
+    "source_video": "mot/clips/118576.mp4",
+    "source_gt": "mot/118576.txt",
+    "source_video_sha256": "30ca9c6caef46a5f2de5f2664ddcc675585fe35f75bd6b7f779cdd6e099498d1",
+    "source_gt_sha256": "902483d9b029bb69c692da8fe0120f593615faf6d17ae2d4db22165247307310",
+    "output_video_sha256": "7bda4d81b434bfe434e97170eacc23c58d049d3b9c3f38f4495e16d49903b683",
+    "output_gt_sha256": "01a4a862ffd7f69c824f7d7111a8bbebda2beee5e2ca5c49bff926f32b6cba0d",
+    "source_metadata": {
+      "fps": 25.0,
+      "frame_count": 5975,
+      "width": 4096,
+      "height": 1080,
+      "duration_seconds": 239.0,
+      "decoded_frames": null
+    },
+    "ground_truth": {
+      "frame_base": 0,
+      "unique_ids": 22,
+      "annotated_frames": 5975,
+      "rows": 131450,
+      "boxes_per_frame_min": 22,
+      "boxes_per_frame_max": 22
+    },
+    "output_metadata": {
+      "fps": 25.0,
+      "frame_count": 800,
+      "width": 4096,
+      "height": 1080,
+      "duration_seconds": 32.0,
+      "decoded_frames": 800
+    },
+    "source_start_frame": 2500,
+    "source_end_frame_exclusive": 3300,
+    "frame_map": "frame_map.json",
+    "source_and_output_frame_base": 0,
+    "timestamp_rule": "frame_index / 25 seconds from first decoded frame; source index = start + clip index",
+    "spatial_transform": "identity; no crop/resize",
+    "visual_alignment_checks": [
+      {
+        "clip_frame": 0,
+        "source_frame": 2500,
+        "mean_absolute_pixel_difference": 1.3356785774230957
+      },
+      {
+        "clip_frame": 400,
+        "source_frame": 2900,
+        "mean_absolute_pixel_difference": 2.091472625732422
+      },
+      {
+        "clip_frame": 799,
+        "source_frame": 3299,
+        "mean_absolute_pixel_difference": 1.7625898122787476
+      }
+    ],
+    "license": "CC BY 4.0",
+    "attribution": "datasets/ATTRIBUTION.md",
+    "gt_scope": "MOT player/goalkeeper boxes and IDs only; no ball/referee/team/pitch GT",
+    "full_match_offset": null,
+    "limitations": [
+      "MOT clip to full-match offset undocumented; do not attach gsr/ball/bas by assumption",
+      "Frame correspondence verified; annotation box accuracy still requires visual review"
+    ],
+    "status": "PASS"
+  }
+]

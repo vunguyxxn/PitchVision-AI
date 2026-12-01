@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "prepared_video_count": 3,
+  "additional_distinct_matches_required": 3,
+  "notes": [
+    "Three distinct-match native panorama clips prepared at pinned HF release v1.2",
+    "Exact 32 seconds / 800 decoded frames each, zero-based MOT/frame map retained",
+    "All selected cameras are fixed; gently moving-camera coverage remains NOT TESTED",
+    "Original Roboflow/DFL demo rights and detection checkpoint clearance remain separate blockers"
+  ],
+  "videos": [
+    {
+      "video_id": "0bfacc_0",
+      "source_url": "https://drive.google.com/uc?id=12TqauVZ9tLAv8kWxTTBFWtgt2hNQ4_ZF",
+      "source_reference": "https://github.com/roboflow/sports/blob/e93359011b2b968a5ef0465613bf6a34f098c885/examples/soccer/setup.sh",
+      "match_information": null,
+      "license_or_permission": "Unresolved DFL competition footage rights; sports MIT not applied to videos",
+      "duration_seconds": null,
+      "fps": null,
+      "resolution": null,
+      "camera_type": "NOT VERIFIED",
+      "known_limitations": [
+        "Not downloaded or inspected",
+        "Match identity and camera criteria unverified"
+      ],
+      "local_file_path": null,
+      "test_status": "BLOCKED"
+    },
+    {
+      "video_id": "2e57b9_0",
+      "source_url": "https://drive.google.com/uc?id=19PGw55V8aA6GZu5-Aac5_9mCy3fNxmEf",
+      "source_reference": "https://github.com/roboflow/sports/blob/e93359011b2b968a5ef0465613bf6a34f098c885/examples/soccer/setup.sh",
+      "match_information": null,
+      "license_or_permission": "Unresolved DFL competition footage rights; sports MIT not applied to videos",
+      "duration_seconds": null,
+      "fps": null,
+      "resolution": null,
+      "camera_type": "NOT VERIFIED",
+      "known_limitations": [
+        "Not downloaded or inspected",
+        "Match identity and camera criteria unverified"
+      ],
+      "local_file_path": null,
+      "test_status": "BLOCKED"
+    },
+    {
+      "video_id": "08fd33_0",
+      "source_url": "https://drive.google.com/uc?id=1OG8K6wqUw9t7lp9ms1M48DxRhwTYciK-",
+      "source_reference": "https://github.com/roboflow/sports/blob/e93359011b2b968a5ef0465613bf6a34f098c885/examples/soccer/setup.sh",
+      "match_information": null,
+      "license_or_permission": "Unresolved DFL competition footage rights; sports MIT not applied to videos",
+      "duration_seconds": null,
+      "fps": null,
+      "resolution": null,
+      "camera_type": "NOT VERIFIED",
+      "known_limitations": [
+        "Not downloaded or inspected",
+        "Match identity and camera criteria unverified"
+      ],
+      "local_file_path": null,
+      "test_status": "BLOCKED"
+    },
+    {
+      "video_id": "573e61_0",
+      "source_url": "https://drive.google.com/uc?id=1yYPKuXbHsCxqjA9G-S6aeR2Kcnos8RPU",
+      "source_reference": "https://github.com/roboflow/sports/blob/e93359011b2b968a5ef0465613bf6a34f098c885/examples/soccer/setup.sh",
+      "match_information": null,
+      "license_or_permission": "Unresolved DFL competition footage rights; sports MIT not applied to videos",
+      "duration_seconds": null,
+      "fps": null,
+      "resolution": null,
+      "camera_type": "NOT VERIFIED",
+      "known_limitations": [
+        "Not downloaded or inspected",
+        "Match identity and camera criteria unverified"
+      ],
+      "local_file_path": null,
+      "test_status": "BLOCKED"
+    },
+    {
+      "video_id": "121364_0",
+      "source_url": "https://drive.google.com/uc?id=1vVwjW1dE1drIdd4ZSILfbCGPD4weoNiu",
+      "source_reference": "https://github.com/roboflow/sports/blob/e93359011b2b968a5ef0465613bf6a34f098c885/examples/soccer/setup.sh",
+      "match_information": null,
+      "license_or_permission": "Unresolved DFL competition footage rights; sports MIT not applied to videos",
+      "duration_seconds": null,
+      "fps": null,
+      "resolution": null,
+      "camera_type": "NOT VERIFIED",
+      "known_limitations": [
+        "Not downloaded or inspected",
+        "Match identity and camera criteria unverified"
+      ],
+      "local_file_path": null,
+      "test_status": "BLOCKED"
+    },
+    {
+      "video_id": "soccertrack-v2-117092",
+      "source_url": "https://huggingface.co/datasets/atomscott/soccertrack-v2/tree/main/videos/117092",
+      "match_information": {
+        "dataset_match_id": "117092",
+        "teams": null
+      },
+      "license_or_permission": "CC BY 4.0 (official LICENSE-DATA); attribution recorded in datasets/ATTRIBUTION.md",
+      "license_url": "https://github.com/AtomScott/SoccerTrack-v2/blob/main/LICENSE-DATA",
+      "duration_seconds": null,
+      "fps": null,
+      "resolution": null,
+      "camera_type": "Publisher describes panoramic 4K; specific clip not verified",
+      "known_limitations": [
+        "Not selected or downloaded; canonical HF access is now verified"
+      ],
+      "local_file_path": null,
+      "test_status": "NOT TESTED",
+      "mirror_source_url": "https://drive.google.com/uc?id=1QMqmairWx_U8TCCPZ4ke56p_vkmLa1Ea"
+    },
+    {
+      "video_id": "soccertrack-v2-117093",
+      "source_url": "https://huggingface.co/datasets/atomscott/soccertrack-v2/resolve/325bd4c57ee8e135ab652f3921d274526ada496b/mot/clips/117093.mp4",
+      "match_information": {
+        "dataset_match_id": "117093",
+        "teams": null
+      },
+      "dataset_release": "v1.2",
+      "dataset_revision": "325bd4c57ee8e135ab652f3921d274526ada496b",
+      "license_or_permission": "CC BY 4.0; gated access accepted by user; local research",
+      "attribution": "datasets/ATTRIBUTION.md",
+      "duration_seconds": 32.0,
+      "fps": 25.0,
+      "resolution": [
+        4096,
+        1080
+      ],
+      "camera_type": "fixed panoramic full-pitch",
+      "local_file_path": "datasets/test_videos/soccertrack-117093/video.mp4",
+      "ground_truth_path": "datasets/test_videos/soccertrack-117093/gt.txt",
+      "frame_map_path": "datasets/test_videos/soccertrack-117093/frame_map.json",
+      "provenance_path": "datasets/test_videos/soccertrack-117093/provenance.json",
+      "source_start_frame": 2500,
+      "frame_count": 800,
+      "source_and_local_frame_base": 0,
+      "timestamp_rule": "frame_index / 25 seconds from first decoded frame; source index = start + clip index",
+      "gt_scope": "MOT player/goalkeeper boxes and IDs only; no ball/referee/team/pitch GT",
+      "sha256_video": "7c62e061d2d8e17ce46214fb4cfe910fd2b5afe7b052a648fcedc2a707d4f889",
+      "sha256_gt": "0a7101e8b5154d77349d0262036635559b01b863075e50472edb0477eafc3be9",
+      "preparation_status": "PASS",
+      "test_status": "NOT TESTED",
+      "roboflow_baseline_status": "BLOCKED",
+      "known_limitations": [
+        "Strong panorama distortion; distant players/ball can be tiny",
+        "Spare stationary balls outside playing area are distractors",
+        "MOT has no ball/referee/team/pitch GT; full-match offset undocumented",
+        "Sampled visual inspection, not exhaustive ball visibility annotation"
+      ]
+    },
+    {
+      "video_id": "soccertrack-v2-118575",
+      "source_url": "https://huggingface.co/datasets/atomscott/soccertrack-v2/resolve/325bd4c57ee8e135ab652f3921d274526ada496b/mot/clips/118575.mp4",
+      "match_information": {
+        "dataset_match_id": "118575",
+        "teams": null
+      },
+      "dataset_release": "v1.2",
+      "dataset_revision": "325bd4c57ee8e135ab652f3921d274526ada496b",
+      "license_or_permission": "CC BY 4.0; gated access accepted by user; local research",
+      "attribution": "datasets/ATTRIBUTION.md",
+      "duration_seconds": 32.0,
+      "fps": 25.0,
+      "resolution": [
+        4096,
+        1080
+      ],
+      "camera_type": "fixed panoramic full-pitch",
+      "local_file_path": "datasets/test_videos/soccertrack-118575/video.mp4",
+      "ground_truth_path": "datasets/test_videos/soccertrack-118575/gt.txt",
+      "frame_map_path": "datasets/test_videos/soccertrack-118575/frame_map.json",
+      "provenance_path": "datasets/test_videos/soccertrack-118575/provenance.json",
+      "source_start_frame": 500,
+      "frame_count": 800,
+      "source_and_local_frame_base": 0,
+      "timestamp_rule": "frame_index / 25 seconds from first decoded frame; source index = start + clip index",
+      "gt_scope": "MOT player/goalkeeper boxes and IDs only; no ball/referee/team/pitch GT",
+      "sha256_video": "f318c8f82c0362de9dfe22ca499c0ab396f29248a947f3efb12f348e6372b5b3",
+      "sha256_gt": "ab4fa5ff92371d4dbc13f4adab51953684d2729a0c09e136772378fd4dd83ed2",
+      "preparation_status": "PASS",
+      "test_status": "NOT TESTED",
+      "roboflow_baseline_status": "BLOCKED",
+      "known_limitations": [
+        "Strong panorama distortion; distant players/ball can be tiny",
+        "Spare stationary balls outside playing area are distractors",
+        "MOT has no ball/referee/team/pitch GT; full-match offset undocumented",
+        "Sampled visual inspection, not exhaustive ball visibility annotation"
+      ]
+    },
+    {
+      "video_id": "soccertrack-v2-118576",
+      "source_url": "https://huggingface.co/datasets/atomscott/soccertrack-v2/resolve/325bd4c57ee8e135ab652f3921d274526ada496b/mot/clips/118576.mp4",
+      "match_information": {
+        "dataset_match_id": "118576",
+        "teams": null
+      },
+      "dataset_release": "v1.2",
+      "dataset_revision": "325bd4c57ee8e135ab652f3921d274526ada496b",
+      "license_or_permission": "CC BY 4.0; gated access accepted by user; local research",
+      "attribution": "datasets/ATTRIBUTION.md",
+      "duration_seconds": 32.0,
+      "fps": 25.0,
+      "resolution": [
+        4096,
+        1080
+      ],
+      "camera_type": "fixed panoramic full-pitch",
+      "local_file_path": "datasets/test_videos/soccertrack-118576/video.mp4",
+      "ground_truth_path": "datasets/test_videos/soccertrack-118576/gt.txt",
+      "frame_map_path": "datasets/test_videos/soccertrack-118576/frame_map.json",
+      "provenance_path": "datasets/test_videos/soccertrack-118576/provenance.json",
+      "source_start_frame": 2500,
+      "frame_count": 800,
+      "source_and_local_frame_base": 0,
+      "timestamp_rule": "frame_index / 25 seconds from first decoded frame; source index = start + clip index",
+      "gt_scope": "MOT player/goalkeeper boxes and IDs only; no ball/referee/team/pitch GT",
+      "sha256_video": "7bda4d81b434bfe434e97170eacc23c58d049d3b9c3f38f4495e16d49903b683",
+      "sha256_gt": "01a4a862ffd7f69c824f7d7111a8bbebda2beee5e2ca5c49bff926f32b6cba0d",
+      "preparation_status": "PASS",
+      "test_status": "NOT TESTED",
+      "roboflow_baseline_status": "BLOCKED",
+      "known_limitations": [
+        "Strong panorama distortion; distant players/ball can be tiny",
+        "Spare stationary balls outside playing area are distractors",
+        "MOT has no ball/referee/team/pitch GT; full-match offset undocumented",
+        "Sampled visual inspection, not exhaustive ball visibility annotation"
+      ]
+    }
+  ]
+}

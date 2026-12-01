@@ -1,0 +1,141 @@
+[
+  {
+    "repo": "SoccerNet/SoccerNet_raw_HQ",
+    "revision": "7f4f0026db767bc8fc875836c3c04d7ac70db946",
+    "gated": "manual",
+    "files": [
+      {
+        "path": ".gitattributes",
+        "size": 217751
+      },
+      {
+        "path": "README.md",
+        "size": 16964
+      }
+    ]
+  },
+  {
+    "repo": "SoccerNet/SoccerNet-Tracking-RAW-Video",
+    "revision": "c2d78f9d35f6f5e9373df176b9cc78cc2dd6db28",
+    "gated": "manual",
+    "files": [
+      {
+        "path": ".gitattributes",
+        "size": 2504
+      },
+      {
+        "path": "README.md",
+        "size": 2493
+      },
+      {
+        "path": "single_camera_games_public.zip",
+        "size": 88734273151
+      }
+    ],
+    "media_access": "BLOCKED",
+    "error_type": "GatedRepoError"
+  },
+  {
+    "repo": "SoccerNet/SN-GSR-2024",
+    "revision": "3cc710eb6d53a23350a3d2863311c1c0a2e645d7",
+    "gated": false,
+    "files": [
+      {
+        "path": ".gitattributes",
+        "size": 2419
+      },
+      {
+        "path": "README.md",
+        "size": 24
+      },
+      {
+        "path": "challenge.zip",
+        "size": 5310696725
+      },
+      {
+        "path": "test.zip",
+        "size": 8845186210
+      },
+      {
+        "path": "train.zip",
+        "size": 9755097159
+      },
+      {
+        "path": "valid.zip",
+        "size": 11169497921
+      }
+    ],
+    "media_access": "PASS"
+  },
+  {
+    "repo": "SoccerNet/SN-GSR-2025",
+    "revision": "ce84ee7d9acb2f9fe999ceed2b38e303ffa5efb9",
+    "gated": false,
+    "files": [
+      {
+        "path": ".gitattributes",
+        "size": 2419
+      },
+      {
+        "path": "README.md",
+        "size": 469
+      },
+      {
+        "path": "challenge.zip",
+        "size": 5310696725
+      },
+      {
+        "path": "test.zip",
+        "size": 8845186210
+      },
+      {
+        "path": "train.zip",
+        "size": 9755097159
+      },
+      {
+        "path": "valid.zip",
+        "size": 11169497921
+      }
+    ],
+    "media_access": "PASS"
+  },
+  {
+    "repo": "SoccerNet/SN-Tracking-2023",
+    "revision": "3777f456d908570e10b19e7354744640e77c351e",
+    "gated": false,
+    "files": [
+      {
+        "path": ".gitattributes",
+        "size": 2504
+      },
+      {
+        "path": "challenge2023.zip",
+        "size": 5311510942
+      },
+      {
+        "path": "test.zip",
+        "size": 8711601474
+      },
+      {
+        "path": "train.zip",
+        "size": 9575523385
+      }
+    ],
+    "media_access": "PASS"
+  },
+  {
+    "repo": "SoccerNet/SoccerNet_raw_HQ_Challenge",
+    "revision": "90b94dfb90cfbab96bd518903cb57813ad566e1f",
+    "gated": "manual",
+    "files": [
+      {
+        "path": ".gitattributes",
+        "size": 2504
+      },
+      {
+        "path": "README.md",
+        "size": 3085
+      }
+    ]
+  }
+]

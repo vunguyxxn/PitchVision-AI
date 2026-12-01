@@ -1,0 +1,33 @@
+[
+  {
+    "command": "python -m pytest tests <upstream>/tests <upstream>/examples/_tests -q --junitxml=benchmarks/tests.xml",
+    "status": "FAIL",
+    "exit_code": 2,
+    "errors": 1,
+    "seconds": 163.08,
+    "reason": "Import file mismatch: duplicate test_soccer.py basename under default import mode"
+  },
+  {
+    "command": "python -m pytest tests <upstream>/tests <upstream>/examples/_tests -q --import-mode=importlib --junitxml=benchmarks/tests.xml",
+    "status": "PASS",
+    "exit_code": 0,
+    "passed": 181,
+    "skipped": 1,
+    "warnings": 12,
+    "seconds": 56.87,
+    "project_passed": 19,
+    "project_skipped": 1,
+    "upstream_passed": 162
+  },
+  {
+    "command": "python -m pytest tests <upstream>/tests <upstream>/examples/_tests -q --import-mode=importlib --junitxml=benchmarks/tests.xml",
+    "status": "PASS",
+    "exit_code": 0,
+    "passed": 186,
+    "skipped": 1,
+    "warnings": 12,
+    "seconds": 77.52,
+    "project_passed": 24,
+    "upstream_passed": 162
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "kind": "player",
+    "status": "PASS",
+    "task": "detect",
+    "classes": {
+      "0": "ball",
+      "1": "goalkeeper",
+      "2": "player",
+      "3": "referee"
+    },
+    "parameters": 68156460,
+    "stride": [
+      8.0,
+      16.0,
+      32.0
+    ],
+    "args_imgsz": 1280,
+    "checkpoint_version": "8.2.11",
+    "train_model": "yolov8x.pt"
+  },
+  {
+    "kind": "ball",
+    "status": "PASS",
+    "task": "detect",
+    "classes": {
+      "0": "ball"
+    },
+    "parameters": 68153571,
+    "stride": [
+      8.0,
+      16.0,
+      32.0
+    ],
+    "args_imgsz": 1280,
+    "checkpoint_version": "8.2.64",
+    "train_model": "yolov8x.pt"
+  },
+  {
+    "kind": "pitch",
+    "status": "PASS",
+    "task": "pose",
+    "classes": {
+      "0": "pitch"
+    },
+    "parameters": 69813891,
+    "stride": [
+      8.0,
+      16.0,
+      32.0
+    ],
+    "args_imgsz": 640,
+    "checkpoint_version": "8.2.10",
+    "train_model": "yolov8x-pose.pt"
+  }
+]

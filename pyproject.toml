@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pitchvision-ai"
+version = "0.1.0"
+description = "Football video analytics foundation; Phase 01 upstream audit"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "sports @ git+https://github.com/roboflow/sports.git@e93359011b2b968a5ef0465613bf6a34f098c885",
+  "supervision==0.25.1",
+  "torch==2.6.0",
+  "torchvision==0.21.0",
+  "opencv-python==4.11.0.86",
+  "numpy==1.26.4",
+  "transformers==4.49.0",
+  "scikit-learn==1.6.1",
+  "umap-learn==0.5.7",
+  "ultralytics==8.3.70",
+  "gdown==5.2.0",
+  "PyYAML==6.0.2",
+  "psutil==7.0.0",
+  "imageio-ffmpeg==0.6.0",
+  "shapely==2.2.0",
+  "fastapi==0.165.0",
+  "uvicorn==0.55.0",
+  "python-multipart==0.0.34",
+  "httpx==0.29.0",
+  "pytest==8.3.4",
+]
+
+[tool.setuptools.packages.find]
+include = ["backend*"]
+namespaces = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["inference: requires approved local model and real video"]
+
+[[tool.uv.index]]
+name = "pytorch-cu124"
+url = "https://download.pytorch.org/whl/cu124"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu124" }
+torchvision = { index = "pytorch-cu124" }

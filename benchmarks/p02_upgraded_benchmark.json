@@ -1,0 +1,1368 @@
+{
+  "task_id": "TASK-P04-01",
+  "date": "2026-12-01",
+  "timezone": "Asia/Bangkok",
+  "baseline_source": "benchmarks/baseline_telemetry.json",
+  "device": "cuda",
+  "half": true,
+  "execution": "sequential, one subprocess per clip",
+  "versions": {
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "ultralytics": "8.3.70",
+    "supervision": "0.25.1",
+    "numpy": "1.26.4",
+    "opencv-python": "4.11.0.86"
+  },
+  "protected_hashes_before": {
+    "backend/cv/adapters/roboflow_adapter.py": "7e0adabaebb83414104c0f927728f006729f817f4bf78e765718cb302b60ec86",
+    "backend/cv/pipeline/baseline.py": "116df1ea0b912dae38f6cf6b2a6f384ceb86b56ed27556138cf8e25910d483a5",
+    "benchmarks/baseline_telemetry.json": "03ceb1b42911ac31e04f739eba3a8c8a6d5b1455f043aed5c2656a1a65111d4e"
+  },
+  "comparison_notes": [
+    "Before FPS is frames/elapsed_seconds from combined Phase 01 telemetry, not standalone mode FPS.",
+    "Before ball coverage is evaluated at stride 10; after is dense every frame. Denominators differ.",
+    "Before per-clip VRAM and detailed calibration failure statuses are absent; null means unavailable.",
+    "Before had no team query skipping, no estimated calibration/ball coordinates, and no ball ROI scheduling.",
+    "After reprojection uses accepted inliers/OK frames and validation-filtered projections; sample counts are retained.",
+    "Out-of-pitch and >2m steps use outfield players and consecutive valid in-pitch frame projections, matching the baseline algorithm.",
+    "Team flips compare successive known labels on a track (including gaps), as in baseline; UNKNOWNs do not count as labels.",
+    "Lower conditional errors or flips do not establish accuracy improvements without coverage/ground truth.",
+    "No calibration validation thresholds, orientation or horizon checks were disabled."
+  ],
+  "runs": [
+    {
+      "clip": "SNGS-060",
+      "command": [
+        "E:\\PitchVision-AI\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "backend.cv.pipeline.unified",
+        "--input",
+        "E:\\PitchVision-AI\\datasets\\demo\\SNGS-060\\video.mp4",
+        "--output",
+        "E:\\PitchVision-AI\\outputs\\unified_p04_v1\\SNGS-060",
+        "--device",
+        "cuda",
+        "--engine",
+        "upgraded",
+        "--half"
+      ],
+      "exit_code": 0,
+      "audit": {
+        "exported_frames": 750,
+        "schema_violations": 0,
+        "outfield_records": 11040,
+        "known_team_records": 10853,
+        "known_team_rate_pct": 98.30615942028986
+      },
+      "before": {
+        "clip": "SNGS-060",
+        "group": "demo",
+        "video": "datasets\\demo\\SNGS-060\\video.mp4",
+        "device": "cuda",
+        "frames": 750,
+        "elapsed_seconds": 414.11,
+        "player_detection": {
+          "frames_with_players": 750,
+          "coverage_pct": 100.0,
+          "mean_players": 17.0,
+          "min_players": 9,
+          "max_players": 28,
+          "mean_goalkeepers": 0.26,
+          "mean_referees": 1.06
+        },
+        "ball_detection": {
+          "evaluated_frames": 75,
+          "stride": 10,
+          "frames_with_raw_ball": 69,
+          "raw_coverage_pct": 92.0,
+          "frames_with_tracked_ball": 69,
+          "tracked_coverage_pct": 92.0,
+          "max_missing_gap_frames": 1,
+          "mean_raw_detections": 1.84
+        },
+        "player_tracking": {
+          "unique_player_tracks": 101,
+          "mean_track_duration_frames": 109.35,
+          "median_track_duration_frames": 24.0,
+          "tracks_under_10_frames": 32
+        },
+        "team_classification": {
+          "fit_crops": 221,
+          "team_transitions": 10943,
+          "team_flips": 366,
+          "track_team_flip_rate_pct": 3.34
+        },
+        "pitch_and_homography": {
+          "mean_valid_keypoints": 9.81,
+          "min_valid_keypoints": 6,
+          "max_valid_keypoints": 15,
+          "frames_ge_4_keypoints": 750,
+          "ge_4_keypoints_pct": 100.0,
+          "frames_homography_ok": 750,
+          "homography_ok_pct": 100.0,
+          "frames_homography_fail": 0,
+          "reproj_err_px_median": 11.71,
+          "reproj_err_px_p90": 16.7,
+          "total_player_projections": 11044,
+          "in_pitch_projections": 11002,
+          "out_of_pitch_projections": 42,
+          "out_of_pitch_rate_pct": 0.38,
+          "frames_all_players_in_pitch": 705,
+          "frames_all_in_pitch_pct": 94.0,
+          "step_jump_m_median": 0.234,
+          "step_jump_m_p95": 1.389,
+          "step_jumps_gt_2m_pct": 2.68,
+          "pitch_assumption_note": "Upstream SoccerPitchConfiguration default 120x70 m (not measured stadium size)."
+        }
+      },
+      "after": {
+        "schema_version": 1,
+        "engine": "upgraded",
+        "input": "E:\\PitchVision-AI\\datasets\\demo\\SNGS-060\\video.mp4",
+        "video_meta": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 25.0,
+          "frames": 750,
+          "duration_seconds": 30.0
+        },
+        "device": "cuda",
+        "half": true,
+        "config": {
+          "ball_stride": 10,
+          "enable_ball": true,
+          "enable_team": true,
+          "max_frames": null,
+          "render_video": false
+        },
+        "frames_expected": 750,
+        "frames_processed": 750,
+        "elapsed_seconds": 202.793,
+        "processing_fps": 3.698,
+        "peak_ram_bytes": 2146648064,
+        "peak_vram_bytes": 1386673664,
+        "team_fit_crops": 220,
+        "calibration_ok_frames": 750,
+        "calibration_fail_frames": 0,
+        "total_player_records": 11776,
+        "observed_positions": 11527,
+        "invalid_positions": 249,
+        "missing_positions": 0,
+        "estimated_positions": 0,
+        "ball_evaluated_frames": 750,
+        "ball_detected_frames": 438,
+        "unique_tracks": 99,
+        "pitch_length_m": 105.0,
+        "pitch_width_m": 68.0,
+        "pitch_assumption_note": "Assumed FIFA standard reference pitch 105.0 x 68.0 m (penalty box 16.5 x 40.32 m; not measured stadium size).",
+        "outputs": {
+          "frames_jsonl": "E:\\PitchVision-AI\\outputs\\unified_p04_v1\\SNGS-060\\frames.jsonl",
+          "annotated_video": null
+        },
+        "calibration_status_counts": {
+          "OK": 750,
+          "RECOVERED_FLOW": 0,
+          "INSUFFICIENT_KEYPOINTS": 0,
+          "COLLINEAR_KEYPOINTS": 0,
+          "RANSAC_FAILED": 0,
+          "VALIDATION_FAILED": 0,
+          "RECOVERY_EXHAUSTED": 0
+        },
+        "calibration_observed_frames": 750,
+        "calibration_estimated_frames": 0,
+        "calibration_missing_frames": 0,
+        "reproj_err_px_median": 15.623800058346031,
+        "out_of_pitch_rate_pct": 1.3224637681159421,
+        "step_jumps_gt_2m_pct": 1.255190637976595,
+        "team_flip_rate_pct": 0.01856837805217714,
+        "projection_samples": 11040,
+        "out_of_pitch_samples": 146,
+        "step_samples": 10596,
+        "step_jumps_gt_2m": 133,
+        "team_transitions": 10771,
+        "team_flips": 2,
+        "ball_observed_frames": 438,
+        "ball_estimated_frames": 281,
+        "ball_missing_frames": 31,
+        "siglip_queries_executed": 716,
+        "siglip_queries_skipped": 10324,
+        "siglip_crops_rejected": 0,
+        "ball_roi_frames": 718,
+        "ball_fullscan_frames": 32,
+        "ball_fullscan_skipped_frames": 0,
+        "ball_out_of_pitch_filtered": 7,
+        "scene_cuts_detected": 0,
+        "raw_bytetrack_ids": 101,
+        "canonical_ids": 99,
+        "stitched_merges": 2,
+        "cmc_valid_frames": 749,
+        "siglip_skip_pct": 93.51449275362319
+      },
+      "comparison": {
+        "processing_fps": {
+          "before": 1.8111129893023592,
+          "after": 3.698
+        },
+        "elapsed_seconds": {
+          "before": 414.11,
+          "after": 202.793
+        },
+        "peak_vram_bytes": {
+          "before": null,
+          "after": 1386673664
+        },
+        "siglip_skip_pct": {
+          "before": 0.0,
+          "after": 93.51449275362319
+        },
+        "calibration_observed_pct": {
+          "before": 100.0,
+          "after": 100.0
+        },
+        "calibration_estimated_pct": {
+          "before": 0.0,
+          "after": 0.0
+        },
+        "calibration_missing_pct": {
+          "before": 0.0,
+          "after": 0.0
+        },
+        "calibration_status_counts": {
+          "before": null,
+          "after": {
+            "OK": 750,
+            "RECOVERED_FLOW": 0,
+            "INSUFFICIENT_KEYPOINTS": 0,
+            "COLLINEAR_KEYPOINTS": 0,
+            "RANSAC_FAILED": 0,
+            "VALIDATION_FAILED": 0,
+            "RECOVERY_EXHAUSTED": 0
+          }
+        },
+        "reproj_err_px_median": {
+          "before": 11.71,
+          "after": 15.623800058346031
+        },
+        "out_of_pitch_rate_pct": {
+          "before": 0.38,
+          "after": 1.3224637681159421
+        },
+        "step_jumps_gt_2m_pct": {
+          "before": 2.68,
+          "after": 1.255190637976595
+        },
+        "team_flip_rate_pct": {
+          "before": 3.34,
+          "after": 0.01856837805217714
+        },
+        "unique_tracks": {
+          "before": 101,
+          "after": 99
+        },
+        "raw_bytetrack_ids": {
+          "before": 101,
+          "after": 101
+        },
+        "canonical_ids": {
+          "before": null,
+          "after": 99
+        },
+        "stitched_merges": {
+          "before": 0,
+          "after": 2
+        },
+        "scene_cuts_detected": {
+          "before": 0,
+          "after": 0
+        },
+        "ball_observed_pct": {
+          "before": 92.0,
+          "after": 58.4
+        },
+        "ball_estimated_pct": {
+          "before": 0.0,
+          "after": 37.46666666666667
+        },
+        "ball_missing_pct": {
+          "before": 8.0,
+          "after": 4.133333333333334
+        },
+        "ball_roi_pct": {
+          "before": 0.0,
+          "after": 95.73333333333333
+        }
+      }
+    },
+    {
+      "clip": "SNGS-097",
+      "command": [
+        "E:\\PitchVision-AI\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "backend.cv.pipeline.unified",
+        "--input",
+        "E:\\PitchVision-AI\\datasets\\demo\\SNGS-097\\video.mp4",
+        "--output",
+        "E:\\PitchVision-AI\\outputs\\unified_p04_v1\\SNGS-097",
+        "--device",
+        "cuda",
+        "--engine",
+        "upgraded",
+        "--half"
+      ],
+      "exit_code": 0,
+      "audit": {
+        "exported_frames": 750,
+        "schema_violations": 0,
+        "outfield_records": 10405,
+        "known_team_records": 10222,
+        "known_team_rate_pct": 98.24123017779914
+      },
+      "before": {
+        "clip": "SNGS-097",
+        "group": "demo",
+        "video": "datasets\\demo\\SNGS-097\\video.mp4",
+        "device": "cuda",
+        "frames": 750,
+        "elapsed_seconds": 432.45,
+        "player_detection": {
+          "frames_with_players": 750,
+          "coverage_pct": 100.0,
+          "mean_players": 15.98,
+          "min_players": 5,
+          "max_players": 25,
+          "mean_goalkeepers": 0.7,
+          "mean_referees": 0.64
+        },
+        "ball_detection": {
+          "evaluated_frames": 75,
+          "stride": 10,
+          "frames_with_raw_ball": 43,
+          "raw_coverage_pct": 57.33,
+          "frames_with_tracked_ball": 43,
+          "tracked_coverage_pct": 57.33,
+          "max_missing_gap_frames": 6,
+          "mean_raw_detections": 0.84
+        },
+        "player_tracking": {
+          "unique_player_tracks": 86,
+          "mean_track_duration_frames": 121.05,
+          "median_track_duration_frames": 33.5,
+          "tracks_under_10_frames": 29
+        },
+        "team_classification": {
+          "fit_crops": 202,
+          "team_transitions": 10324,
+          "team_flips": 209,
+          "track_team_flip_rate_pct": 2.02
+        },
+        "pitch_and_homography": {
+          "mean_valid_keypoints": 10.03,
+          "min_valid_keypoints": 2,
+          "max_valid_keypoints": 12,
+          "frames_ge_4_keypoints": 747,
+          "ge_4_keypoints_pct": 99.6,
+          "frames_homography_ok": 747,
+          "homography_ok_pct": 99.6,
+          "frames_homography_fail": 3,
+          "reproj_err_px_median": 15.21,
+          "reproj_err_px_p90": 22.71,
+          "total_player_projections": 10366,
+          "in_pitch_projections": 10081,
+          "out_of_pitch_projections": 285,
+          "out_of_pitch_rate_pct": 2.75,
+          "frames_all_players_in_pitch": 683,
+          "frames_all_in_pitch_pct": 91.07,
+          "step_jump_m_median": 0.368,
+          "step_jump_m_p95": 3.406,
+          "step_jumps_gt_2m_pct": 8.77,
+          "pitch_assumption_note": "Upstream SoccerPitchConfiguration default 120x70 m (not measured stadium size)."
+        }
+      },
+      "after": {
+        "schema_version": 1,
+        "engine": "upgraded",
+        "input": "E:\\PitchVision-AI\\datasets\\demo\\SNGS-097\\video.mp4",
+        "video_meta": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 25.0,
+          "frames": 750,
+          "duration_seconds": 30.0
+        },
+        "device": "cuda",
+        "half": true,
+        "config": {
+          "ball_stride": 10,
+          "enable_ball": true,
+          "enable_team": true,
+          "max_frames": null,
+          "render_video": false
+        },
+        "frames_expected": 750,
+        "frames_processed": 750,
+        "elapsed_seconds": 295.006,
+        "processing_fps": 2.542,
+        "peak_ram_bytes": 2126708736,
+        "peak_vram_bytes": 1386673152,
+        "team_fit_crops": 202,
+        "calibration_ok_frames": 747,
+        "calibration_fail_frames": 3,
+        "total_player_records": 11203,
+        "observed_positions": 10555,
+        "invalid_positions": 470,
+        "missing_positions": 41,
+        "estimated_positions": 137,
+        "ball_evaluated_frames": 750,
+        "ball_detected_frames": 230,
+        "unique_tracks": 83,
+        "pitch_length_m": 105.0,
+        "pitch_width_m": 68.0,
+        "pitch_assumption_note": "Assumed FIFA standard reference pitch 105.0 x 68.0 m (penalty box 16.5 x 40.32 m; not measured stadium size).",
+        "outputs": {
+          "frames_jsonl": "E:\\PitchVision-AI\\outputs\\unified_p04_v1\\SNGS-097\\frames.jsonl",
+          "annotated_video": null
+        },
+        "calibration_status_counts": {
+          "OK": 730,
+          "RECOVERED_FLOW": 17,
+          "INSUFFICIENT_KEYPOINTS": 0,
+          "COLLINEAR_KEYPOINTS": 0,
+          "RANSAC_FAILED": 0,
+          "VALIDATION_FAILED": 0,
+          "RECOVERY_EXHAUSTED": 1,
+          "TEMPORAL_TELEPORT_REJECTED": 2
+        },
+        "calibration_observed_frames": 730,
+        "calibration_estimated_frames": 17,
+        "calibration_missing_frames": 3,
+        "reproj_err_px_median": 14.913750476226191,
+        "out_of_pitch_rate_pct": 3.789778206364513,
+        "step_jumps_gt_2m_pct": 3.9621464226289516,
+        "team_flip_rate_pct": 0.039397222495814045,
+        "projection_samples": 10370,
+        "out_of_pitch_samples": 393,
+        "step_samples": 9616,
+        "step_jumps_gt_2m": 381,
+        "team_transitions": 10153,
+        "team_flips": 4,
+        "ball_observed_frames": 230,
+        "ball_estimated_frames": 365,
+        "ball_missing_frames": 155,
+        "siglip_queries_executed": 646,
+        "siglip_queries_skipped": 9759,
+        "siglip_crops_rejected": 0,
+        "ball_roi_frames": 594,
+        "ball_fullscan_frames": 156,
+        "ball_fullscan_skipped_frames": 0,
+        "ball_out_of_pitch_filtered": 37,
+        "scene_cuts_detected": 0,
+        "raw_bytetrack_ids": 85,
+        "canonical_ids": 83,
+        "stitched_merges": 2,
+        "cmc_valid_frames": 749,
+        "siglip_skip_pct": 93.7914464199904
+      },
+      "comparison": {
+        "processing_fps": {
+          "before": 1.734304543877905,
+          "after": 2.542
+        },
+        "elapsed_seconds": {
+          "before": 432.45,
+          "after": 295.006
+        },
+        "peak_vram_bytes": {
+          "before": null,
+          "after": 1386673152
+        },
+        "siglip_skip_pct": {
+          "before": 0.0,
+          "after": 93.7914464199904
+        },
+        "calibration_observed_pct": {
+          "before": 99.6,
+          "after": 97.33333333333333
+        },
+        "calibration_estimated_pct": {
+          "before": 0.0,
+          "after": 2.2666666666666666
+        },
+        "calibration_missing_pct": {
+          "before": 0.4,
+          "after": 0.4
+        },
+        "calibration_status_counts": {
+          "before": null,
+          "after": {
+            "OK": 730,
+            "RECOVERED_FLOW": 17,
+            "INSUFFICIENT_KEYPOINTS": 0,
+            "COLLINEAR_KEYPOINTS": 0,
+            "RANSAC_FAILED": 0,
+            "VALIDATION_FAILED": 0,
+            "RECOVERY_EXHAUSTED": 1,
+            "TEMPORAL_TELEPORT_REJECTED": 2
+          }
+        },
+        "reproj_err_px_median": {
+          "before": 15.21,
+          "after": 14.913750476226191
+        },
+        "out_of_pitch_rate_pct": {
+          "before": 2.75,
+          "after": 3.789778206364513
+        },
+        "step_jumps_gt_2m_pct": {
+          "before": 8.77,
+          "after": 3.9621464226289516
+        },
+        "team_flip_rate_pct": {
+          "before": 2.02,
+          "after": 0.039397222495814045
+        },
+        "unique_tracks": {
+          "before": 86,
+          "after": 83
+        },
+        "raw_bytetrack_ids": {
+          "before": 86,
+          "after": 85
+        },
+        "canonical_ids": {
+          "before": null,
+          "after": 83
+        },
+        "stitched_merges": {
+          "before": 0,
+          "after": 2
+        },
+        "scene_cuts_detected": {
+          "before": 0,
+          "after": 0
+        },
+        "ball_observed_pct": {
+          "before": 57.33,
+          "after": 30.666666666666668
+        },
+        "ball_estimated_pct": {
+          "before": 0.0,
+          "after": 48.666666666666664
+        },
+        "ball_missing_pct": {
+          "before": 42.67,
+          "after": 20.666666666666668
+        },
+        "ball_roi_pct": {
+          "before": 0.0,
+          "after": 79.2
+        }
+      }
+    },
+    {
+      "clip": "SNGS-078",
+      "command": [
+        "E:\\PitchVision-AI\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "backend.cv.pipeline.unified",
+        "--input",
+        "E:\\PitchVision-AI\\datasets\\demo\\SNGS-078\\video.mp4",
+        "--output",
+        "E:\\PitchVision-AI\\outputs\\unified_p04_v1\\SNGS-078",
+        "--device",
+        "cuda",
+        "--engine",
+        "upgraded",
+        "--half"
+      ],
+      "exit_code": 0,
+      "audit": {
+        "exported_frames": 750,
+        "schema_violations": 0,
+        "outfield_records": 8095,
+        "known_team_records": 7901,
+        "known_team_rate_pct": 97.6034589252625
+      },
+      "before": {
+        "clip": "SNGS-078",
+        "group": "demo",
+        "video": "datasets\\demo\\SNGS-078\\video.mp4",
+        "device": "cuda",
+        "frames": 750,
+        "elapsed_seconds": 371.27,
+        "player_detection": {
+          "frames_with_players": 750,
+          "coverage_pct": 100.0,
+          "mean_players": 13.62,
+          "min_players": 4,
+          "max_players": 22,
+          "mean_goalkeepers": 0.34,
+          "mean_referees": 0.3
+        },
+        "ball_detection": {
+          "evaluated_frames": 75,
+          "stride": 10,
+          "frames_with_raw_ball": 51,
+          "raw_coverage_pct": 68.0,
+          "frames_with_tracked_ball": 51,
+          "tracked_coverage_pct": 68.0,
+          "max_missing_gap_frames": 3,
+          "mean_raw_detections": 0.96
+        },
+        "player_tracking": {
+          "unique_player_tracks": 100,
+          "mean_track_duration_frames": 81.15,
+          "median_track_duration_frames": 38.0,
+          "tracks_under_10_frames": 29
+        },
+        "team_classification": {
+          "fit_crops": 182,
+          "team_transitions": 8015,
+          "team_flips": 504,
+          "track_team_flip_rate_pct": 6.29
+        },
+        "pitch_and_homography": {
+          "mean_valid_keypoints": 9.09,
+          "min_valid_keypoints": 0,
+          "max_valid_keypoints": 21,
+          "frames_ge_4_keypoints": 699,
+          "ge_4_keypoints_pct": 93.2,
+          "frames_homography_ok": 699,
+          "homography_ok_pct": 93.2,
+          "frames_homography_fail": 51,
+          "reproj_err_px_median": 15.44,
+          "reproj_err_px_p90": 28.13,
+          "total_player_projections": 7745,
+          "in_pitch_projections": 7537,
+          "out_of_pitch_projections": 208,
+          "out_of_pitch_rate_pct": 2.69,
+          "frames_all_players_in_pitch": 575,
+          "frames_all_in_pitch_pct": 76.67,
+          "step_jump_m_median": 0.532,
+          "step_jump_m_p95": 5.417,
+          "step_jumps_gt_2m_pct": 12.09,
+          "pitch_assumption_note": "Upstream SoccerPitchConfiguration default 120x70 m (not measured stadium size)."
+        }
+      },
+      "after": {
+        "schema_version": 1,
+        "engine": "upgraded",
+        "input": "E:\\PitchVision-AI\\datasets\\demo\\SNGS-078\\video.mp4",
+        "video_meta": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 25.0,
+          "frames": 750,
+          "duration_seconds": 30.0
+        },
+        "device": "cuda",
+        "half": true,
+        "config": {
+          "ball_stride": 10,
+          "enable_ball": true,
+          "enable_team": true,
+          "max_frames": null,
+          "render_video": false
+        },
+        "frames_expected": 750,
+        "frames_processed": 750,
+        "elapsed_seconds": 264.043,
+        "processing_fps": 2.84,
+        "peak_ram_bytes": 2136047616,
+        "peak_vram_bytes": 1386673152,
+        "team_fit_crops": 183,
+        "calibration_ok_frames": 707,
+        "calibration_fail_frames": 43,
+        "total_player_records": 8410,
+        "observed_positions": 7641,
+        "invalid_positions": 195,
+        "missing_positions": 363,
+        "estimated_positions": 211,
+        "ball_evaluated_frames": 750,
+        "ball_detected_frames": 378,
+        "unique_tracks": 96,
+        "pitch_length_m": 105.0,
+        "pitch_width_m": 68.0,
+        "pitch_assumption_note": "Assumed FIFA standard reference pitch 105.0 x 68.0 m (penalty box 16.5 x 40.32 m; not measured stadium size).",
+        "outputs": {
+          "frames_jsonl": "E:\\PitchVision-AI\\outputs\\unified_p04_v1\\SNGS-078\\frames.jsonl",
+          "annotated_video": null
+        },
+        "calibration_status_counts": {
+          "OK": 681,
+          "RECOVERED_FLOW": 26,
+          "INSUFFICIENT_KEYPOINTS": 25,
+          "COLLINEAR_KEYPOINTS": 2,
+          "RANSAC_FAILED": 0,
+          "VALIDATION_FAILED": 6,
+          "RECOVERY_EXHAUSTED": 2,
+          "TEMPORAL_TELEPORT_REJECTED": 8
+        },
+        "calibration_observed_frames": 681,
+        "calibration_estimated_frames": 26,
+        "calibration_missing_frames": 43,
+        "reproj_err_px_median": 20.32488511808907,
+        "out_of_pitch_rate_pct": 2.3339780786589297,
+        "step_jumps_gt_2m_pct": 8.584589614740368,
+        "team_flip_rate_pct": 0.05116398055768739,
+        "projection_samples": 7755,
+        "out_of_pitch_samples": 181,
+        "step_samples": 7164,
+        "step_jumps_gt_2m": 615,
+        "team_transitions": 7818,
+        "team_flips": 4,
+        "ball_observed_frames": 378,
+        "ball_estimated_frames": 260,
+        "ball_missing_frames": 112,
+        "siglip_queries_executed": 690,
+        "siglip_queries_skipped": 7405,
+        "siglip_crops_rejected": 0,
+        "ball_roi_frames": 637,
+        "ball_fullscan_frames": 113,
+        "ball_fullscan_skipped_frames": 0,
+        "ball_out_of_pitch_filtered": 26,
+        "scene_cuts_detected": 0,
+        "raw_bytetrack_ids": 102,
+        "canonical_ids": 96,
+        "stitched_merges": 7,
+        "cmc_valid_frames": 749,
+        "siglip_skip_pct": 91.47621988882025
+      },
+      "comparison": {
+        "processing_fps": {
+          "before": 2.0200931936326665,
+          "after": 2.84
+        },
+        "elapsed_seconds": {
+          "before": 371.27,
+          "after": 264.043
+        },
+        "peak_vram_bytes": {
+          "before": null,
+          "after": 1386673152
+        },
+        "siglip_skip_pct": {
+          "before": 0.0,
+          "after": 91.47621988882025
+        },
+        "calibration_observed_pct": {
+          "before": 93.2,
+          "after": 90.8
+        },
+        "calibration_estimated_pct": {
+          "before": 0.0,
+          "after": 3.466666666666667
+        },
+        "calibration_missing_pct": {
+          "before": 6.8,
+          "after": 5.733333333333333
+        },
+        "calibration_status_counts": {
+          "before": null,
+          "after": {
+            "OK": 681,
+            "RECOVERED_FLOW": 26,
+            "INSUFFICIENT_KEYPOINTS": 25,
+            "COLLINEAR_KEYPOINTS": 2,
+            "RANSAC_FAILED": 0,
+            "VALIDATION_FAILED": 6,
+            "RECOVERY_EXHAUSTED": 2,
+            "TEMPORAL_TELEPORT_REJECTED": 8
+          }
+        },
+        "reproj_err_px_median": {
+          "before": 15.44,
+          "after": 20.32488511808907
+        },
+        "out_of_pitch_rate_pct": {
+          "before": 2.69,
+          "after": 2.3339780786589297
+        },
+        "step_jumps_gt_2m_pct": {
+          "before": 12.09,
+          "after": 8.584589614740368
+        },
+        "team_flip_rate_pct": {
+          "before": 6.29,
+          "after": 0.05116398055768739
+        },
+        "unique_tracks": {
+          "before": 100,
+          "after": 96
+        },
+        "raw_bytetrack_ids": {
+          "before": 100,
+          "after": 102
+        },
+        "canonical_ids": {
+          "before": null,
+          "after": 96
+        },
+        "stitched_merges": {
+          "before": 0,
+          "after": 7
+        },
+        "scene_cuts_detected": {
+          "before": 0,
+          "after": 0
+        },
+        "ball_observed_pct": {
+          "before": 68.0,
+          "after": 50.4
+        },
+        "ball_estimated_pct": {
+          "before": 0.0,
+          "after": 34.666666666666664
+        },
+        "ball_missing_pct": {
+          "before": 32.0,
+          "after": 14.933333333333334
+        },
+        "ball_roi_pct": {
+          "before": 0.0,
+          "after": 84.93333333333334
+        }
+      }
+    },
+    {
+      "clip": "SNGS-187",
+      "command": [
+        "E:\\PitchVision-AI\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "backend.cv.pipeline.unified",
+        "--input",
+        "E:\\PitchVision-AI\\datasets\\demo\\SNGS-187\\video.mp4",
+        "--output",
+        "E:\\PitchVision-AI\\outputs\\unified_p04_v1\\SNGS-187",
+        "--device",
+        "cuda",
+        "--engine",
+        "upgraded",
+        "--half"
+      ],
+      "exit_code": 0,
+      "audit": {
+        "exported_frames": 750,
+        "schema_violations": 0,
+        "outfield_records": 12093,
+        "known_team_records": 11968,
+        "known_team_rate_pct": 98.96634416604647
+      },
+      "before": {
+        "clip": "SNGS-187",
+        "group": "demo",
+        "video": "datasets\\demo\\SNGS-187\\video.mp4",
+        "device": "cuda",
+        "frames": 750,
+        "elapsed_seconds": 467.86,
+        "player_detection": {
+          "frames_with_players": 750,
+          "coverage_pct": 100.0,
+          "mean_players": 17.4,
+          "min_players": 12,
+          "max_players": 24,
+          "mean_goalkeepers": 0.0,
+          "mean_referees": 0.57
+        },
+        "ball_detection": {
+          "evaluated_frames": 75,
+          "stride": 10,
+          "frames_with_raw_ball": 37,
+          "raw_coverage_pct": 49.33,
+          "frames_with_tracked_ball": 37,
+          "tracked_coverage_pct": 49.33,
+          "max_missing_gap_frames": 8,
+          "mean_raw_detections": 0.53
+        },
+        "player_tracking": {
+          "unique_player_tracks": 54,
+          "mean_track_duration_frames": 224.04,
+          "median_track_duration_frames": 122.0,
+          "tracks_under_10_frames": 12
+        },
+        "team_classification": {
+          "fit_crops": 220,
+          "team_transitions": 12044,
+          "team_flips": 180,
+          "track_team_flip_rate_pct": 1.49
+        },
+        "pitch_and_homography": {
+          "mean_valid_keypoints": 9.42,
+          "min_valid_keypoints": 0,
+          "max_valid_keypoints": 13,
+          "frames_ge_4_keypoints": 704,
+          "ge_4_keypoints_pct": 93.87,
+          "frames_homography_ok": 704,
+          "homography_ok_pct": 93.87,
+          "frames_homography_fail": 46,
+          "reproj_err_px_median": 14.73,
+          "reproj_err_px_p90": 24.2,
+          "total_player_projections": 11407,
+          "in_pitch_projections": 11320,
+          "out_of_pitch_projections": 87,
+          "out_of_pitch_rate_pct": 0.76,
+          "frames_all_players_in_pitch": 631,
+          "frames_all_in_pitch_pct": 84.13,
+          "step_jump_m_median": 0.431,
+          "step_jump_m_p95": 2.72,
+          "step_jumps_gt_2m_pct": 8.15,
+          "pitch_assumption_note": "Upstream SoccerPitchConfiguration default 120x70 m (not measured stadium size)."
+        }
+      },
+      "after": {
+        "schema_version": 1,
+        "engine": "upgraded",
+        "input": "E:\\PitchVision-AI\\datasets\\demo\\SNGS-187\\video.mp4",
+        "video_meta": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 25.0,
+          "frames": 750,
+          "duration_seconds": 30.0
+        },
+        "device": "cuda",
+        "half": true,
+        "config": {
+          "ball_stride": 10,
+          "enable_ball": true,
+          "enable_team": true,
+          "max_frames": null,
+          "render_video": false
+        },
+        "frames_expected": 750,
+        "frames_processed": 750,
+        "elapsed_seconds": 318.307,
+        "processing_fps": 2.356,
+        "peak_ram_bytes": 2129371136,
+        "peak_vram_bytes": 1386673152,
+        "team_fit_crops": 221,
+        "calibration_ok_frames": 708,
+        "calibration_fail_frames": 42,
+        "total_player_records": 12416,
+        "observed_positions": 11555,
+        "invalid_positions": 66,
+        "missing_positions": 660,
+        "estimated_positions": 135,
+        "ball_evaluated_frames": 750,
+        "ball_detected_frames": 208,
+        "unique_tracks": 52,
+        "pitch_length_m": 105.0,
+        "pitch_width_m": 68.0,
+        "pitch_assumption_note": "Assumed FIFA standard reference pitch 105.0 x 68.0 m (penalty box 16.5 x 40.32 m; not measured stadium size).",
+        "outputs": {
+          "frames_jsonl": "E:\\PitchVision-AI\\outputs\\unified_p04_v1\\SNGS-187\\frames.jsonl",
+          "annotated_video": null
+        },
+        "calibration_status_counts": {
+          "OK": 700,
+          "RECOVERED_FLOW": 8,
+          "INSUFFICIENT_KEYPOINTS": 37,
+          "COLLINEAR_KEYPOINTS": 1,
+          "RANSAC_FAILED": 0,
+          "VALIDATION_FAILED": 0,
+          "RECOVERY_EXHAUSTED": 1,
+          "TEMPORAL_TELEPORT_REJECTED": 3
+        },
+        "calibration_observed_frames": 700,
+        "calibration_estimated_frames": 8,
+        "calibration_missing_frames": 42,
+        "reproj_err_px_median": 13.542400032017193,
+        "out_of_pitch_rate_pct": 0.575765506411934,
+        "step_jumps_gt_2m_pct": 3.369149517392096,
+        "team_flip_rate_pct": 0.033551417547391375,
+        "projection_samples": 11463,
+        "out_of_pitch_samples": 66,
+        "step_samples": 10982,
+        "step_jumps_gt_2m": 370,
+        "team_transitions": 11922,
+        "team_flips": 4,
+        "ball_observed_frames": 208,
+        "ball_estimated_frames": 346,
+        "ball_missing_frames": 196,
+        "siglip_queries_executed": 505,
+        "siglip_queries_skipped": 11581,
+        "siglip_crops_rejected": 7,
+        "ball_roi_frames": 553,
+        "ball_fullscan_frames": 197,
+        "ball_fullscan_skipped_frames": 0,
+        "ball_out_of_pitch_filtered": 0,
+        "scene_cuts_detected": 0,
+        "raw_bytetrack_ids": 56,
+        "canonical_ids": 52,
+        "stitched_merges": 4,
+        "cmc_valid_frames": 749,
+        "siglip_skip_pct": 95.82161178222736
+      },
+      "comparison": {
+        "processing_fps": {
+          "before": 1.603043645534989,
+          "after": 2.356
+        },
+        "elapsed_seconds": {
+          "before": 467.86,
+          "after": 318.307
+        },
+        "peak_vram_bytes": {
+          "before": null,
+          "after": 1386673152
+        },
+        "siglip_skip_pct": {
+          "before": 0.0,
+          "after": 95.82161178222736
+        },
+        "calibration_observed_pct": {
+          "before": 93.86666666666666,
+          "after": 93.33333333333333
+        },
+        "calibration_estimated_pct": {
+          "before": 0.0,
+          "after": 1.0666666666666667
+        },
+        "calibration_missing_pct": {
+          "before": 6.133333333333334,
+          "after": 5.6
+        },
+        "calibration_status_counts": {
+          "before": null,
+          "after": {
+            "OK": 700,
+            "RECOVERED_FLOW": 8,
+            "INSUFFICIENT_KEYPOINTS": 37,
+            "COLLINEAR_KEYPOINTS": 1,
+            "RANSAC_FAILED": 0,
+            "VALIDATION_FAILED": 0,
+            "RECOVERY_EXHAUSTED": 1,
+            "TEMPORAL_TELEPORT_REJECTED": 3
+          }
+        },
+        "reproj_err_px_median": {
+          "before": 14.73,
+          "after": 13.542400032017193
+        },
+        "out_of_pitch_rate_pct": {
+          "before": 0.76,
+          "after": 0.575765506411934
+        },
+        "step_jumps_gt_2m_pct": {
+          "before": 8.15,
+          "after": 3.369149517392096
+        },
+        "team_flip_rate_pct": {
+          "before": 1.49,
+          "after": 0.033551417547391375
+        },
+        "unique_tracks": {
+          "before": 54,
+          "after": 52
+        },
+        "raw_bytetrack_ids": {
+          "before": 54,
+          "after": 56
+        },
+        "canonical_ids": {
+          "before": null,
+          "after": 52
+        },
+        "stitched_merges": {
+          "before": 0,
+          "after": 4
+        },
+        "scene_cuts_detected": {
+          "before": 0,
+          "after": 0
+        },
+        "ball_observed_pct": {
+          "before": 49.33,
+          "after": 27.733333333333334
+        },
+        "ball_estimated_pct": {
+          "before": 0.0,
+          "after": 46.13333333333333
+        },
+        "ball_missing_pct": {
+          "before": 50.67,
+          "after": 26.133333333333333
+        },
+        "ball_roi_pct": {
+          "before": 0.0,
+          "after": 73.73333333333333
+        }
+      }
+    },
+    {
+      "clip": "SNGS-040",
+      "command": [
+        "E:\\PitchVision-AI\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "backend.cv.pipeline.unified",
+        "--input",
+        "E:\\PitchVision-AI\\datasets\\challenge\\SNGS-040\\video.mp4",
+        "--output",
+        "E:\\PitchVision-AI\\outputs\\unified_p04_v1\\SNGS-040",
+        "--device",
+        "cuda",
+        "--engine",
+        "upgraded",
+        "--half"
+      ],
+      "exit_code": 0,
+      "audit": {
+        "exported_frames": 750,
+        "schema_violations": 0,
+        "outfield_records": 10316,
+        "known_team_records": 10117,
+        "known_team_rate_pct": 98.07095773555642
+      },
+      "before": {
+        "clip": "SNGS-040",
+        "group": "challenge",
+        "video": "datasets\\challenge\\SNGS-040\\video.mp4",
+        "device": "cuda",
+        "frames": 750,
+        "elapsed_seconds": 391.64,
+        "player_detection": {
+          "frames_with_players": 750,
+          "coverage_pct": 100.0,
+          "mean_players": 17.03,
+          "min_players": 9,
+          "max_players": 28,
+          "mean_goalkeepers": 0.53,
+          "mean_referees": 0.83
+        },
+        "ball_detection": {
+          "evaluated_frames": 75,
+          "stride": 10,
+          "frames_with_raw_ball": 19,
+          "raw_coverage_pct": 25.33,
+          "frames_with_tracked_ball": 19,
+          "tracked_coverage_pct": 25.33,
+          "max_missing_gap_frames": 13,
+          "mean_raw_detections": 0.28
+        },
+        "player_tracking": {
+          "unique_player_tracks": 98,
+          "mean_track_duration_frames": 105.51,
+          "median_track_duration_frames": 36.0,
+          "tracks_under_10_frames": 36
+        },
+        "team_classification": {
+          "fit_crops": 232,
+          "team_transitions": 10242,
+          "team_flips": 657,
+          "track_team_flip_rate_pct": 6.41
+        },
+        "pitch_and_homography": {
+          "mean_valid_keypoints": 9.88,
+          "min_valid_keypoints": 0,
+          "max_valid_keypoints": 14,
+          "frames_ge_4_keypoints": 734,
+          "ge_4_keypoints_pct": 97.87,
+          "frames_homography_ok": 734,
+          "homography_ok_pct": 97.87,
+          "frames_homography_fail": 16,
+          "reproj_err_px_median": 15.42,
+          "reproj_err_px_p90": 28.26,
+          "total_player_projections": 10188,
+          "in_pitch_projections": 9840,
+          "out_of_pitch_projections": 348,
+          "out_of_pitch_rate_pct": 3.42,
+          "frames_all_players_in_pitch": 549,
+          "frames_all_in_pitch_pct": 73.2,
+          "step_jump_m_median": 0.563,
+          "step_jump_m_p95": 5.355,
+          "step_jumps_gt_2m_pct": 19.62,
+          "pitch_assumption_note": "Upstream SoccerPitchConfiguration default 120x70 m (not measured stadium size)."
+        }
+      },
+      "after": {
+        "schema_version": 1,
+        "engine": "upgraded",
+        "input": "E:\\PitchVision-AI\\datasets\\challenge\\SNGS-040\\video.mp4",
+        "video_meta": {
+          "width": 1920,
+          "height": 1080,
+          "fps": 25.0,
+          "frames": 750,
+          "duration_seconds": 30.0
+        },
+        "device": "cuda",
+        "half": true,
+        "config": {
+          "ball_stride": 10,
+          "enable_ball": true,
+          "enable_team": true,
+          "max_frames": null,
+          "render_video": false
+        },
+        "frames_expected": 750,
+        "frames_processed": 750,
+        "elapsed_seconds": 424.9,
+        "processing_fps": 1.765,
+        "peak_ram_bytes": 2122182656,
+        "peak_vram_bytes": 1386673152,
+        "team_fit_crops": 232,
+        "calibration_ok_frames": 734,
+        "calibration_fail_frames": 16,
+        "total_player_records": 11011,
+        "observed_positions": 10764,
+        "invalid_positions": 76,
+        "missing_positions": 149,
+        "estimated_positions": 22,
+        "ball_evaluated_frames": 750,
+        "ball_detected_frames": 103,
+        "unique_tracks": 103,
+        "pitch_length_m": 105.0,
+        "pitch_width_m": 68.0,
+        "pitch_assumption_note": "Assumed FIFA standard reference pitch 105.0 x 68.0 m (penalty box 16.5 x 40.32 m; not measured stadium size).",
+        "outputs": {
+          "frames_jsonl": "E:\\PitchVision-AI\\outputs\\unified_p04_v1\\SNGS-040\\frames.jsonl",
+          "annotated_video": null
+        },
+        "calibration_status_counts": {
+          "OK": 732,
+          "RECOVERED_FLOW": 2,
+          "INSUFFICIENT_KEYPOINTS": 15,
+          "COLLINEAR_KEYPOINTS": 0,
+          "RANSAC_FAILED": 0,
+          "VALIDATION_FAILED": 0,
+          "RECOVERY_EXHAUSTED": 0,
+          "TEMPORAL_TELEPORT_REJECTED": 1
+        },
+        "calibration_observed_frames": 732,
+        "calibration_estimated_frames": 2,
+        "calibration_missing_frames": 16,
+        "reproj_err_px_median": 16.54533610590768,
+        "out_of_pitch_rate_pct": 0.491690431704199,
+        "step_jumps_gt_2m_pct": 10.98326359832636,
+        "team_flip_rate_pct": 0.029892387405340774,
+        "projection_samples": 10169,
+        "out_of_pitch_samples": 50,
+        "step_samples": 9560,
+        "step_jumps_gt_2m": 1050,
+        "team_transitions": 10036,
+        "team_flips": 3,
+        "ball_observed_frames": 103,
+        "ball_estimated_frames": 341,
+        "ball_missing_frames": 306,
+        "siglip_queries_executed": 708,
+        "siglip_queries_skipped": 9608,
+        "siglip_crops_rejected": 0,
+        "ball_roi_frames": 443,
+        "ball_fullscan_frames": 307,
+        "ball_fullscan_skipped_frames": 0,
+        "ball_out_of_pitch_filtered": 2,
+        "scene_cuts_detected": 0,
+        "raw_bytetrack_ids": 107,
+        "canonical_ids": 103,
+        "stitched_merges": 4,
+        "cmc_valid_frames": 749,
+        "siglip_skip_pct": 93.136874757658
+      },
+      "comparison": {
+        "processing_fps": {
+          "before": 1.915024001634154,
+          "after": 1.765
+        },
+        "elapsed_seconds": {
+          "before": 391.64,
+          "after": 424.9
+        },
+        "peak_vram_bytes": {
+          "before": null,
+          "after": 1386673152
+        },
+        "siglip_skip_pct": {
+          "before": 0.0,
+          "after": 93.136874757658
+        },
+        "calibration_observed_pct": {
+          "before": 97.86666666666666,
+          "after": 97.6
+        },
+        "calibration_estimated_pct": {
+          "before": 0.0,
+          "after": 0.26666666666666666
+        },
+        "calibration_missing_pct": {
+          "before": 2.1333333333333333,
+          "after": 2.1333333333333333
+        },
+        "calibration_status_counts": {
+          "before": null,
+          "after": {
+            "OK": 732,
+            "RECOVERED_FLOW": 2,
+            "INSUFFICIENT_KEYPOINTS": 15,
+            "COLLINEAR_KEYPOINTS": 0,
+            "RANSAC_FAILED": 0,
+            "VALIDATION_FAILED": 0,
+            "RECOVERY_EXHAUSTED": 0,
+            "TEMPORAL_TELEPORT_REJECTED": 1
+          }
+        },
+        "reproj_err_px_median": {
+          "before": 15.42,
+          "after": 16.54533610590768
+        },
+        "out_of_pitch_rate_pct": {
+          "before": 3.42,
+          "after": 0.491690431704199
+        },
+        "step_jumps_gt_2m_pct": {
+          "before": 19.62,
+          "after": 10.98326359832636
+        },
+        "team_flip_rate_pct": {
+          "before": 6.41,
+          "after": 0.029892387405340774
+        },
+        "unique_tracks": {
+          "before": 98,
+          "after": 103
+        },
+        "raw_bytetrack_ids": {
+          "before": 98,
+          "after": 107
+        },
+        "canonical_ids": {
+          "before": null,
+          "after": 103
+        },
+        "stitched_merges": {
+          "before": 0,
+          "after": 4
+        },
+        "scene_cuts_detected": {
+          "before": 0,
+          "after": 0
+        },
+        "ball_observed_pct": {
+          "before": 25.33,
+          "after": 13.733333333333333
+        },
+        "ball_estimated_pct": {
+          "before": 0.0,
+          "after": 45.46666666666667
+        },
+        "ball_missing_pct": {
+          "before": 74.67,
+          "after": 40.8
+        },
+        "ball_roi_pct": {
+          "before": 0.0,
+          "after": 59.06666666666667
+        }
+      }
+    }
+  ],
+  "protected_hashes_after": {
+    "backend/cv/adapters/roboflow_adapter.py": "7e0adabaebb83414104c0f927728f006729f817f4bf78e765718cb302b60ec86",
+    "backend/cv/pipeline/baseline.py": "116df1ea0b912dae38f6cf6b2a6f384ceb86b56ed27556138cf8e25910d483a5",
+    "benchmarks/baseline_telemetry.json": "03ceb1b42911ac31e04f739eba3a8c8a6d5b1455f043aed5c2656a1a65111d4e"
+  }
+}

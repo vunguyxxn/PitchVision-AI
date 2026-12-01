@@ -1,0 +1,659 @@
+{
+  "task_id": "TASK-P03-01",
+  "date": "2026-12-01",
+  "timezone": "Asia/Bangkok",
+  "dataset": "SoccerNet/SN-GSR-2024 (rev 3cc710eb6d53a23350a3d2863311c1c0a2e645d7)",
+  "predictions_root": "outputs\\unified_p04_v1",
+  "coordinate_mapping": {
+    "normalized_105x68": "x_sn = (x_rf / L - 0.5) * 105.0, y_sn = (y_rf / W - 0.5) * 68.0",
+    "raw_120x70": "x_raw = x_rf - L / 2.0, y_raw = y_rf - W / 2.0"
+  },
+  "total_eval_seconds": 5.12,
+  "clips": [
+    {
+      "clip": "SNGS-060",
+      "group": "demo",
+      "predictions": "outputs\\unified_p04_v1\\SNGS-060\\frames.jsonl",
+      "ground_truth": "datasets\\demo\\SNGS-060\\Labels-GameState.json",
+      "eval_seconds": 1.1,
+      "labeled_frames": 750,
+      "detection_people": {
+        "tp": 11270,
+        "fp": 506,
+        "fn": 1536,
+        "precision": 0.957,
+        "recall": 0.8801,
+        "f1": 0.9169
+      },
+      "detection_outfield": {
+        "tp": 9761,
+        "fp": 1279,
+        "fn": 1318,
+        "precision": 0.8841,
+        "recall": 0.881,
+        "f1": 0.8826
+      },
+      "tracking": {
+        "id_switches": 79,
+        "matched_transitions": 11245,
+        "id_switch_rate_pct": 0.703,
+        "gt_unique_tracks": 25,
+        "pred_unique_tracks": 99,
+        "mean_pred_tracks_per_gt": 3.92,
+        "idtp": 8744,
+        "idfp": 3032,
+        "idfn": 4062,
+        "id_precision": 0.7425,
+        "id_recall": 0.6828,
+        "idf1": 0.7114
+      },
+      "team": {
+        "gt_team_labeled_matched": 9793,
+        "known_predictions": 9645,
+        "unknown_predictions": 148,
+        "team_coverage_pct": 98.49,
+        "team_unknown_pct": 1.51,
+        "team_accuracy_pct": 96.92,
+        "mapped_orientation": "0->left,1->right"
+      },
+      "ball": {
+        "observed_only": {
+          "tp": 264,
+          "fp": 174,
+          "fn": 470,
+          "precision": 0.6027,
+          "recall": 0.3597,
+          "f1": 0.4505,
+          "ball_gt_frames": 734,
+          "ball_pred_frames": 438,
+          "ball_pixel_mae_px": 3.28,
+          "ball_pitch_mae_m": 5.265,
+          "ball_pitch_pairs": 264
+        },
+        "observed_plus_estimated": {
+          "tp": 307,
+          "fp": 412,
+          "fn": 427,
+          "precision": 0.427,
+          "recall": 0.4183,
+          "f1": 0.4226,
+          "ball_gt_frames": 734,
+          "ball_pred_frames": 719,
+          "ball_pixel_mae_px": 4.01,
+          "ball_pitch_mae_m": 5.247,
+          "ball_pitch_pairs": 299
+        }
+      },
+      "pitch_coordinates": {
+        "source_pitch_dimensions_m": [
+          105.0,
+          68.0
+        ],
+        "gt_valid_pitch_pairs": 11270,
+        "pred_valid_pitch_pairs": 11031,
+        "coord_coverage_pct": 97.88,
+        "normalized_105x68_all": {
+          "count": 11031,
+          "mae_m": 5.153,
+          "rmse_m": 5.6,
+          "median_err_m": 5.312,
+          "p90_err_m": 7.622,
+          "mean_dx_m": -0.506,
+          "mean_dy_m": -2.812
+        },
+        "normalized_105x68_observed": {
+          "count": 11031,
+          "mae_m": 5.153,
+          "rmse_m": 5.6,
+          "median_err_m": 5.312,
+          "p90_err_m": 7.622,
+          "mean_dx_m": -0.506,
+          "mean_dy_m": -2.812
+        },
+        "normalized_105x68_estimated": {
+          "count": 0,
+          "mae_m": null,
+          "rmse_m": null,
+          "median_err_m": null,
+          "p90_err_m": null,
+          "mean_dx_m": null,
+          "mean_dy_m": null
+        },
+        "raw_120x70_all": {
+          "count": 11031,
+          "mae_m": 5.153,
+          "rmse_m": 5.6,
+          "median_err_m": 5.312,
+          "p90_err_m": 7.622,
+          "mean_dx_m": -0.506,
+          "mean_dy_m": -2.812
+        },
+        "cleaned_trajectory_105x68": {
+          "count": 10036,
+          "mae_m": 5.148,
+          "rmse_m": 5.586,
+          "median_err_m": 5.327,
+          "p90_err_m": 7.611,
+          "mean_dx_m": -0.449,
+          "mean_dy_m": -2.873
+        }
+      }
+    },
+    {
+      "clip": "SNGS-097",
+      "group": "demo",
+      "predictions": "outputs\\unified_p04_v1\\SNGS-097\\frames.jsonl",
+      "ground_truth": "datasets\\demo\\SNGS-097\\Labels-GameState.json",
+      "eval_seconds": 1.0,
+      "labeled_frames": 750,
+      "detection_people": {
+        "tp": 10630,
+        "fp": 573,
+        "fn": 1468,
+        "precision": 0.9489,
+        "recall": 0.8787,
+        "f1": 0.9124
+      },
+      "detection_outfield": {
+        "tp": 9312,
+        "fp": 1093,
+        "fn": 1399,
+        "precision": 0.895,
+        "recall": 0.8694,
+        "f1": 0.882
+      },
+      "tracking": {
+        "id_switches": 75,
+        "matched_transitions": 10609,
+        "id_switch_rate_pct": 0.707,
+        "gt_unique_tracks": 21,
+        "pred_unique_tracks": 83,
+        "mean_pred_tracks_per_gt": 3.9,
+        "idtp": 7425,
+        "idfp": 3778,
+        "idfn": 4673,
+        "id_precision": 0.6628,
+        "id_recall": 0.6137,
+        "idf1": 0.6373
+      },
+      "team": {
+        "gt_team_labeled_matched": 9373,
+        "known_predictions": 9207,
+        "unknown_predictions": 166,
+        "team_coverage_pct": 98.23,
+        "team_unknown_pct": 1.77,
+        "team_accuracy_pct": 84.15,
+        "mapped_orientation": "0->left,1->right"
+      },
+      "ball": {
+        "observed_only": {
+          "tp": 135,
+          "fp": 95,
+          "fn": 599,
+          "precision": 0.587,
+          "recall": 0.1839,
+          "f1": 0.2801,
+          "ball_gt_frames": 734,
+          "ball_pred_frames": 230,
+          "ball_pixel_mae_px": 3.07,
+          "ball_pitch_mae_m": 13.32,
+          "ball_pitch_pairs": 133
+        },
+        "observed_plus_estimated": {
+          "tp": 218,
+          "fp": 377,
+          "fn": 516,
+          "precision": 0.3664,
+          "recall": 0.297,
+          "f1": 0.3281,
+          "ball_gt_frames": 734,
+          "ball_pred_frames": 595,
+          "ball_pixel_mae_px": 4.01,
+          "ball_pitch_mae_m": 13.02,
+          "ball_pitch_pairs": 209
+        }
+      },
+      "pitch_coordinates": {
+        "source_pitch_dimensions_m": [
+          105.0,
+          68.0
+        ],
+        "gt_valid_pitch_pairs": 10630,
+        "pred_valid_pitch_pairs": 10254,
+        "coord_coverage_pct": 96.46,
+        "normalized_105x68_all": {
+          "count": 10254,
+          "mae_m": 7.369,
+          "rmse_m": 10.649,
+          "median_err_m": 5.38,
+          "p90_err_m": 14.115,
+          "mean_dx_m": -1.973,
+          "mean_dy_m": -4.519
+        },
+        "normalized_105x68_observed": {
+          "count": 10122,
+          "mae_m": 7.203,
+          "rmse_m": 10.151,
+          "median_err_m": 5.326,
+          "p90_err_m": 13.724,
+          "mean_dx_m": -1.855,
+          "mean_dy_m": -4.398
+        },
+        "normalized_105x68_estimated": {
+          "count": 132,
+          "mae_m": 20.141,
+          "rmse_m": 30.119,
+          "median_err_m": 14.796,
+          "p90_err_m": 25.811,
+          "mean_dx_m": -11.024,
+          "mean_dy_m": -13.785
+        },
+        "raw_120x70_all": {
+          "count": 10254,
+          "mae_m": 7.369,
+          "rmse_m": 10.649,
+          "median_err_m": 5.38,
+          "p90_err_m": 14.115,
+          "mean_dx_m": -1.973,
+          "mean_dy_m": -4.519
+        },
+        "cleaned_trajectory_105x68": {
+          "count": 8649,
+          "mae_m": 7.068,
+          "rmse_m": 10.344,
+          "median_err_m": 5.217,
+          "p90_err_m": 13.191,
+          "mean_dx_m": -1.824,
+          "mean_dy_m": -4.177
+        }
+      }
+    },
+    {
+      "clip": "SNGS-078",
+      "group": "demo",
+      "predictions": "outputs\\unified_p04_v1\\SNGS-078\\frames.jsonl",
+      "ground_truth": "datasets\\demo\\SNGS-078\\Labels-GameState.json",
+      "eval_seconds": 0.83,
+      "labeled_frames": 750,
+      "detection_people": {
+        "tp": 7982,
+        "fp": 428,
+        "fn": 1738,
+        "precision": 0.9491,
+        "recall": 0.8212,
+        "f1": 0.8805
+      },
+      "detection_outfield": {
+        "tp": 7026,
+        "fp": 1069,
+        "fn": 1385,
+        "precision": 0.8679,
+        "recall": 0.8353,
+        "f1": 0.8513
+      },
+      "tracking": {
+        "id_switches": 96,
+        "matched_transitions": 7958,
+        "id_switch_rate_pct": 1.206,
+        "gt_unique_tracks": 24,
+        "pred_unique_tracks": 96,
+        "mean_pred_tracks_per_gt": 3.96,
+        "idtp": 4659,
+        "idfp": 3751,
+        "idfn": 5061,
+        "id_precision": 0.554,
+        "id_recall": 0.4793,
+        "idf1": 0.514
+      },
+      "team": {
+        "gt_team_labeled_matched": 7034,
+        "known_predictions": 6905,
+        "unknown_predictions": 129,
+        "team_coverage_pct": 98.17,
+        "team_unknown_pct": 1.83,
+        "team_accuracy_pct": 86.29,
+        "mapped_orientation": "0->right,1->left"
+      },
+      "ball": {
+        "observed_only": {
+          "tp": 331,
+          "fp": 47,
+          "fn": 402,
+          "precision": 0.8757,
+          "recall": 0.4516,
+          "f1": 0.5959,
+          "ball_gt_frames": 733,
+          "ball_pred_frames": 378,
+          "ball_pixel_mae_px": 2.62,
+          "ball_pitch_mae_m": 18.413,
+          "ball_pitch_pairs": 298
+        },
+        "observed_plus_estimated": {
+          "tp": 450,
+          "fp": 188,
+          "fn": 283,
+          "precision": 0.7053,
+          "recall": 0.6139,
+          "f1": 0.6565,
+          "ball_gt_frames": 733,
+          "ball_pred_frames": 638,
+          "ball_pixel_mae_px": 3.35,
+          "ball_pitch_mae_m": 16.871,
+          "ball_pitch_pairs": 393
+        }
+      },
+      "pitch_coordinates": {
+        "source_pitch_dimensions_m": [
+          105.0,
+          68.0
+        ],
+        "gt_valid_pitch_pairs": 7982,
+        "pred_valid_pitch_pairs": 7458,
+        "coord_coverage_pct": 93.44,
+        "normalized_105x68_all": {
+          "count": 7458,
+          "mae_m": 18.457,
+          "rmse_m": 29.287,
+          "median_err_m": 8.056,
+          "p90_err_m": 60.847,
+          "mean_dx_m": 1.298,
+          "mean_dy_m": -4.042
+        },
+        "normalized_105x68_observed": {
+          "count": 7262,
+          "mae_m": 17.07,
+          "rmse_m": 27.301,
+          "median_err_m": 7.942,
+          "p90_err_m": 57.332,
+          "mean_dx_m": 2.969,
+          "mean_dy_m": -3.868
+        },
+        "normalized_105x68_estimated": {
+          "count": 196,
+          "mae_m": 69.827,
+          "rmse_m": 70.86,
+          "median_err_m": 67.602,
+          "p90_err_m": 88.273,
+          "mean_dx_m": -60.588,
+          "mean_dy_m": -10.503
+        },
+        "raw_120x70_all": {
+          "count": 7458,
+          "mae_m": 18.457,
+          "rmse_m": 29.287,
+          "median_err_m": 8.056,
+          "p90_err_m": 60.847,
+          "mean_dx_m": 1.298,
+          "mean_dy_m": -4.042
+        },
+        "cleaned_trajectory_105x68": {
+          "count": 5920,
+          "mae_m": 17.254,
+          "rmse_m": 27.663,
+          "median_err_m": 7.956,
+          "p90_err_m": 58.902,
+          "mean_dx_m": 0.044,
+          "mean_dy_m": -3.971
+        }
+      }
+    },
+    {
+      "clip": "SNGS-187",
+      "group": "demo",
+      "predictions": "outputs\\unified_p04_v1\\SNGS-187\\frames.jsonl",
+      "ground_truth": "datasets\\demo\\SNGS-187\\Labels-GameState.json",
+      "eval_seconds": 1.03,
+      "labeled_frames": 750,
+      "detection_people": {
+        "tp": 12054,
+        "fp": 362,
+        "fn": 1929,
+        "precision": 0.9708,
+        "recall": 0.862,
+        "f1": 0.9132
+      },
+      "detection_outfield": {
+        "tp": 11502,
+        "fp": 591,
+        "fn": 1196,
+        "precision": 0.9511,
+        "recall": 0.9058,
+        "f1": 0.9279
+      },
+      "tracking": {
+        "id_switches": 94,
+        "matched_transitions": 12031,
+        "id_switch_rate_pct": 0.781,
+        "gt_unique_tracks": 23,
+        "pred_unique_tracks": 52,
+        "mean_pred_tracks_per_gt": 3.26,
+        "idtp": 8508,
+        "idfp": 3908,
+        "idfn": 5475,
+        "id_precision": 0.6852,
+        "id_recall": 0.6085,
+        "idf1": 0.6446
+      },
+      "team": {
+        "gt_team_labeled_matched": 11515,
+        "known_predictions": 11404,
+        "unknown_predictions": 111,
+        "team_coverage_pct": 99.04,
+        "team_unknown_pct": 0.96,
+        "team_accuracy_pct": 82.13,
+        "mapped_orientation": "0->right,1->left"
+      },
+      "ball": {
+        "observed_only": {
+          "tp": 107,
+          "fp": 101,
+          "fn": 621,
+          "precision": 0.5144,
+          "recall": 0.147,
+          "f1": 0.2286,
+          "ball_gt_frames": 728,
+          "ball_pred_frames": 208,
+          "ball_pixel_mae_px": 3.99,
+          "ball_pitch_mae_m": 15.326,
+          "ball_pitch_pairs": 98
+        },
+        "observed_plus_estimated": {
+          "tp": 177,
+          "fp": 377,
+          "fn": 551,
+          "precision": 0.3195,
+          "recall": 0.2431,
+          "f1": 0.2761,
+          "ball_gt_frames": 728,
+          "ball_pred_frames": 554,
+          "ball_pixel_mae_px": 5.13,
+          "ball_pitch_mae_m": 14.72,
+          "ball_pitch_pairs": 159
+        }
+      },
+      "pitch_coordinates": {
+        "source_pitch_dimensions_m": [
+          105.0,
+          68.0
+        ],
+        "gt_valid_pitch_pairs": 12047,
+        "pred_valid_pitch_pairs": 11343,
+        "coord_coverage_pct": 94.16,
+        "normalized_105x68_all": {
+          "count": 11343,
+          "mae_m": 19.034,
+          "rmse_m": 26.067,
+          "median_err_m": 13.542,
+          "p90_err_m": 55.004,
+          "mean_dx_m": -9.572,
+          "mean_dy_m": 11.864
+        },
+        "normalized_105x68_observed": {
+          "count": 11213,
+          "mae_m": 19.012,
+          "rmse_m": 26.04,
+          "median_err_m": 13.545,
+          "p90_err_m": 54.896,
+          "mean_dx_m": -9.568,
+          "mean_dy_m": 11.858
+        },
+        "normalized_105x68_estimated": {
+          "count": 130,
+          "mae_m": 20.897,
+          "rmse_m": 28.326,
+          "median_err_m": 13.524,
+          "p90_err_m": 58.824,
+          "mean_dx_m": -9.947,
+          "mean_dy_m": 12.39
+        },
+        "raw_120x70_all": {
+          "count": 11343,
+          "mae_m": 19.034,
+          "rmse_m": 26.067,
+          "median_err_m": 13.542,
+          "p90_err_m": 55.004,
+          "mean_dx_m": -9.572,
+          "mean_dy_m": 11.864
+        },
+        "cleaned_trajectory_105x68": {
+          "count": 9544,
+          "mae_m": 18.257,
+          "rmse_m": 25.072,
+          "median_err_m": 13.208,
+          "p90_err_m": 26.195,
+          "mean_dx_m": -8.904,
+          "mean_dy_m": 11.784
+        }
+      }
+    },
+    {
+      "clip": "SNGS-040",
+      "group": "challenge",
+      "predictions": "outputs\\unified_p04_v1\\SNGS-040\\frames.jsonl",
+      "ground_truth": "datasets\\challenge\\SNGS-040\\Labels-GameState.json",
+      "eval_seconds": 1.15,
+      "labeled_frames": 750,
+      "detection_people": {
+        "tp": 10260,
+        "fp": 751,
+        "fn": 3739,
+        "precision": 0.9318,
+        "recall": 0.7329,
+        "f1": 0.8205
+      },
+      "detection_outfield": {
+        "tp": 9114,
+        "fp": 1202,
+        "fn": 3312,
+        "precision": 0.8835,
+        "recall": 0.7335,
+        "f1": 0.8015
+      },
+      "tracking": {
+        "id_switches": 103,
+        "matched_transitions": 10236,
+        "id_switch_rate_pct": 1.006,
+        "gt_unique_tracks": 24,
+        "pred_unique_tracks": 103,
+        "mean_pred_tracks_per_gt": 4.62,
+        "idtp": 6705,
+        "idfp": 4306,
+        "idfn": 7294,
+        "id_precision": 0.6089,
+        "id_recall": 0.479,
+        "idf1": 0.5362
+      },
+      "team": {
+        "gt_team_labeled_matched": 9220,
+        "known_predictions": 9061,
+        "unknown_predictions": 159,
+        "team_coverage_pct": 98.28,
+        "team_unknown_pct": 1.72,
+        "team_accuracy_pct": 94.11,
+        "mapped_orientation": "0->left,1->right"
+      },
+      "ball": {
+        "observed_only": {
+          "tp": 1,
+          "fp": 102,
+          "fn": 749,
+          "precision": 0.0097,
+          "recall": 0.0013,
+          "f1": 0.0023,
+          "ball_gt_frames": 750,
+          "ball_pred_frames": 103,
+          "ball_pixel_mae_px": 23.87,
+          "ball_pitch_mae_m": 0.697,
+          "ball_pitch_pairs": 1
+        },
+        "observed_plus_estimated": {
+          "tp": 1,
+          "fp": 443,
+          "fn": 749,
+          "precision": 0.0023,
+          "recall": 0.0013,
+          "f1": 0.0017,
+          "ball_gt_frames": 750,
+          "ball_pred_frames": 444,
+          "ball_pixel_mae_px": 23.87,
+          "ball_pitch_mae_m": 0.697,
+          "ball_pitch_pairs": 1
+        }
+      },
+      "pitch_coordinates": {
+        "source_pitch_dimensions_m": [
+          105.0,
+          68.0
+        ],
+        "gt_valid_pitch_pairs": 10260,
+        "pred_valid_pitch_pairs": 10045,
+        "coord_coverage_pct": 97.9,
+        "normalized_105x68_all": {
+          "count": 10045,
+          "mae_m": 12.064,
+          "rmse_m": 18.003,
+          "median_err_m": 7.479,
+          "p90_err_m": 27.311,
+          "mean_dx_m": -5.195,
+          "mean_dy_m": -0.23
+        },
+        "normalized_105x68_observed": {
+          "count": 10025,
+          "mae_m": 12.052,
+          "rmse_m": 18.0,
+          "median_err_m": 7.47,
+          "p90_err_m": 27.312,
+          "mean_dx_m": -5.195,
+          "mean_dy_m": -0.221
+        },
+        "normalized_105x68_estimated": {
+          "count": 20,
+          "mae_m": 18.281,
+          "rmse_m": 19.401,
+          "median_err_m": 17.911,
+          "p90_err_m": 25.248,
+          "mean_dx_m": -5.113,
+          "mean_dy_m": -4.595
+        },
+        "raw_120x70_all": {
+          "count": 10045,
+          "mae_m": 12.064,
+          "rmse_m": 18.003,
+          "median_err_m": 7.479,
+          "p90_err_m": 27.311,
+          "mean_dx_m": -5.195,
+          "mean_dy_m": -0.23
+        },
+        "cleaned_trajectory_105x68": {
+          "count": 7435,
+          "mae_m": 11.097,
+          "rmse_m": 16.557,
+          "median_err_m": 7.101,
+          "p90_err_m": 26.241,
+          "mean_dx_m": -4.371,
+          "mean_dy_m": 0.3
+        }
+      }
+    }
+  ]
+}
