@@ -31,3 +31,5 @@ datasets/demo/
 datasets/challenge/
 datasets/benchmark/
 .ultralytics/
+
+.netlify/
